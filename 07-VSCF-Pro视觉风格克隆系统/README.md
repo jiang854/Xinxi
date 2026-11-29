@@ -1,6 +1,6 @@
 # VSCF-Pro｜视觉风格克隆系统
 
-**版本：** 1.0（审核版）  
+**版本：** 1.1（风格档案扩展）  
 **英文名称：** Visual Style Cloning Framework — Professional  
 **模块定位：** Xinxi 知识库中的独立视觉风格提取、结构化建模、主题迁移与提示词复用工具。
 
@@ -30,9 +30,11 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 标准调用口令：[QUICK_COMMANDS.md](QUICK_COMMANDS.md)。
 
+风格档案索引：[profiles/README.md](profiles/README.md)。
+
 ## 3. 目录结构
 
-```text
+~~~text
 07-VSCF-Pro视觉风格克隆系统/
 ├── README.md
 ├── START_HERE.md
@@ -55,16 +57,30 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
     ├── README.md
     ├── STYLE_001_明亮通透的幻想环境绘画/
     │   └── style-profile.json
-    └── STYLE_002_高对比红色概念摄影海报/
-        └── style-profile.json
-```
+    ├── STYLE_002_高对比红色概念摄影海报/
+    │   └── style-profile.json
+    ├── STYLE_003_暖赭金与深青绿叙事厚涂插画/
+    │   ├── style-profile.json
+    │   ├── prompt-cn.json
+    │   ├── prompt-en.json
+    │   ├── prompt-simple-cn.md
+    │   ├── prompt-natural-language.md
+    │   └── validation/cross-theme-tests.md
+    └── STYLE_004_极简肌理纸片拼贴插画/
+        ├── style-profile.json
+        ├── prompt-cn.json
+        ├── prompt-en.json
+        ├── prompt-simple-cn.md
+        ├── prompt-natural-language.md
+        └── validation/cross-theme-tests.md
+~~~
 
 ## 4. 两种通用模板的用途
 
 | 文件 | 用途 | 主要使用时机 |
 |---|---|---|
-| `01_风格档案创建模板_STYLE_PROFILE.json` | 定义风格档案的数据结构，保存STYLE DNA | 提取新风格、创建新的STYLE档案 |
-| `02_主题迁移输入模板_THEME_INPUT.json` | 输入新主题及生成要求，并指定调用的STYLE ID | 使用已有风格迁移主题、扩展主题系列 |
+| 01_风格档案创建模板_STYLE_PROFILE.json | 定义风格档案的数据结构，保存STYLE DNA | 提取新风格、创建新的STYLE档案 |
+| 02_主题迁移输入模板_THEME_INPUT.json | 输入新主题及生成要求，并指定调用的STYLE ID | 使用已有风格迁移主题、扩展主题系列 |
 
 这两个文件都是系统级通用模板，不分别对应某一个STYLE档案。所有风格档案共用风格档案创建模板；所有主题迁移任务共用主题迁移输入模板。
 
@@ -76,6 +92,7 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 - 跨主题稳定性必须通过实际生成结果验证。
 - 不同模型的图像生成能力、文字渲染和参数解释不同；统一JSON不代表像素级结果相同。
 - 用户上传的参考图片默认不随档案入库；如需保存原图，应另行确认版权、来源和存储范围。
+- tested 表示已完成初步跨主题测试；stable 需要更多参考样本和主题验证，不能由少量测试自动推定。
 
 ## 6. 版本原则
 

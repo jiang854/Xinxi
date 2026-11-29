@@ -1,0 +1,245 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_003_DeepTeal_Ochre_Painterly_Narrative",
+  "status": "tested",
+  "source_reference": {
+    "reference_count": 1,
+    "reference_description": "单张9:16叙事性数字绘画：人物在密集的传统食物制作/备餐场景中搅拌大型器皿，周围分布多个碗盘、食材和协作人物。人物穿深色青绿色衣物与浅暖色头巾。",
+    "source_asset_name": "image(2).png",
+    "source_dimensions": "675x1200",
+    "source_aspect_ratio": "9:16",
+    "analysis_date": "2026-11-29",
+    "evidence_notes": [
+      "可观察到深青绿、蓝绿色与橄榄绿构成环境暗部和大面积中间调。",
+      "可观察到暖赭金、琥珀橙和金黄色集中于受光面、人物手部、器皿和工作材料。",
+      "光线具有明确方向性，暖色亮部与深青绿阴影形成显著冷暖对照。",
+      "视角为高机位斜俯视，人物、器皿、碗盘和背景人物形成密集的层叠空间。",
+      "画面采用几何化数字厚涂和宽幅、不规则、可见的绘画笔触，整体为哑光而非摄影质感。",
+      "主体和关键器物较精细，背景以色块、结构和笔触概括，细节密度有明显层级。"
+    ],
+    "confidence": {
+      "color_logic": "high",
+      "lighting_logic": "medium_high",
+      "composition_logic": "high",
+      "painting_language": "high",
+      "material_logic": "medium_high",
+      "cross_theme_stability": "initially_tested"
+    }
+  },
+  "style_profile": {
+    "style_name": "暖赭金与深青绿叙事厚涂插画",
+    "style_name_en": "Warm Ochre & Deep Teal Painterly Narrative Illustration",
+    "style_definition": "以深青绿与橄榄绿构成环境基调，以暖赭金、琥珀和金黄色方向性受光形成强烈冷暖对照；通过高机位斜俯视、密集层叠空间、几何化数字厚涂、宽幅不规则笔触和局部精细刻画，形成温暖、浓郁、生活化且具有叙事深度的插画风格。",
+    "style_identity": {
+      "art_category": "叙事性数字绘画、环境概念插画",
+      "medium": "绘画化数字厚涂",
+      "rendering": "stylized painterly realism，非摄影写实",
+      "visual_character": "浓郁、温暖、层叠、具有手工制作和生活场景的叙事感",
+      "emotional_identity": "温暖、浓郁、生活化、神秘、叙事性"
+    },
+    "style_invariants": {
+      "01_style_identity": {
+        "rule": "保持绘画化数字厚涂与叙事性环境插画身份，不转为摄影、扁平矢量或光滑3D渲染。",
+        "preserve": true
+      },
+      "02_color_system": {
+        "dominant_colors": [
+          "深青绿",
+          "蓝绿色",
+          "橄榄绿",
+          "暖赭金",
+          "琥珀橙",
+          "金黄色"
+        ],
+        "color_relationship": "深冷色环境与暖金色受光面形成强烈但统一的冷暖对照。",
+        "shadow_colors": "深青绿、蓝绿和暗橄榄色。",
+        "highlight_colors": "暖赭金、琥珀、金黄和少量橙色。",
+        "adaptation_rule": "新主题可调整局部色彩面积，但必须保留深青绿/橄榄绿与暖赭金/琥珀色的核心冷暖关系。",
+        "preserve": true
+      },
+      "03_lighting_system": {
+        "rule": "采用明确方向性的暖色自然光或场景光，受光面呈金色、琥珀色，阴影保持深青绿与冷暗色。",
+        "contrast": "中高反差，亮部集中，不将整幅画面照成均匀平光。",
+        "adaptation_rule": "光源方向可随新主题调整，但必须维持暖亮部与冷暗部的分离及光影塑形作用。",
+        "preserve": true
+      },
+      "04_composition_system": {
+        "rule": "以高机位斜俯视或明显的上方观察视角组织画面，使用斜向结构、前中后景叠压和丰富的空间穿插。",
+        "visual_hierarchy": "核心人物/主体清晰，工作对象或关键道具形成前景引导，背景提供环境叙事。",
+        "adaptation_rule": "可按新主题改变主体位置和道具布局，但保持斜向组织、层叠空间和密集而可读的视觉路径。",
+        "preserve": true
+      },
+      "05_scale_system": {
+        "rule": "前景器物或材料可适度放大，主体与环境形成沉浸式近距离空间关系，背景人物或建筑用于建立场景尺度。",
+        "adaptation_rule": "根据新主题重设尺度关系，不强制沿用碗盘、食材或厨房器物。",
+        "preserve": true
+      },
+      "06_painting_language": {
+        "rule": "使用几何化数字厚涂、宽幅不规则笔触、可见的色块叠加和表现性边缘；造型兼具概括性与足够识别度。",
+        "avoid": "照片级皮肤、金属和布料渲染；无笔触的光滑渐变。",
+        "preserve": true
+      },
+      "07_edge_hierarchy": {
+        "primary_edge": "核心人物、手部、关键器物或新主题焦点具有清晰可辨的轮廓。",
+        "secondary_edge": "中景结构和次要道具以可见笔触适度柔化。",
+        "tertiary_edge": "远景和背景通过色块、低对比和笔触概括。",
+        "adaptation_rule": "按新主题的视觉焦点重新分配清晰度，但保留前景/焦点较清晰、环境层级逐渐概括的边缘秩序。",
+        "preserve": true
+      },
+      "08_finish_control": {
+        "focal_area": "主体、手部动作、关键工具或叙事物件精细刻画。",
+        "secondary_area": "中景器物和环境结构中等精细。",
+        "background_area": "背景人物、建筑和杂项适度概括。",
+        "adaptation_rule": "细节优先服务叙事焦点，不要求所有区域同等精细。",
+        "preserve": true
+      },
+      "09_information_density": {
+        "density_logic": "整体信息密度较高，多个物件、人物或结构共同建立生活化场景，但必须有明确主次。",
+        "focal_density": "细节集中在主体动作和关键材料/器物。",
+        "background_logic": "背景可以丰富，但不能与主体争夺视觉中心。",
+        "preserve": true
+      },
+      "10_material_texture": {
+        "rule": "木材、织物、石材、陶器、食材及其他新主题材质均通过统一的厚涂笔触、暖色反光和哑光色块表现。",
+        "adaptation_rule": "根据新主题重新匹配材质，不强制使用原图的食物、器皿或织物。",
+        "preserve": true
+      },
+      "11_subject_design": {
+        "rule": "人物与物体保持可识别的自然结构，但允许几何化概括；人物姿态和手部动作应服务于叙事。",
+        "adaptation_rule": "主体可完全替换，必须保留新主体的语义准确性和关键特征，不复制原图人物身份、头巾、服装或搅拌动作。",
+        "preserve": true
+      },
+      "12_visual_anchor": {
+        "anchors": [
+          "深青绿/蓝绿色/橄榄绿环境基调",
+          "暖赭金/琥珀/金黄色受光面",
+          "明确方向性的暖光与深色阴影",
+          "高机位斜俯视与密集层叠空间",
+          "几何化数字厚涂与宽幅不规则笔触",
+          "哑光质感和局部精细、整体概括"
+        ],
+        "preserve": true
+      },
+      "13_visual_tension": {
+        "rule": "通过冷暖色对照、明暗对照、密集与疏朗、主体与环境、近景与远景之间的关系形成叙事张力。",
+        "emotional_effect": "温暖、浓郁、生活化、神秘并具有故事正在发生的感觉。",
+        "preserve": true
+      }
+    },
+    "narrative_identity": {
+      "narrator_identity": "贴近人物与环境的观察者，以绘画化场景记录具有生活厚度的行动。",
+      "emotional_base": [
+        "温暖",
+        "浓郁",
+        "生活化",
+        "神秘",
+        "叙事性"
+      ],
+      "audience_feeling": "感受到场景的温度、劳动/行动的过程、环境的丰富层次和故事感。"
+    }
+  },
+  "reference_content_filter": {
+    "reference_specific_elements": [
+      "原图中心人物及其具体身份",
+      "浅色头巾和深色服装的具体搭配",
+      "搅拌大型食物器皿的动作",
+      "原图碗盘、食材和备餐台",
+      "原图背景人物和具体场景",
+      "器皿上的不可辨识文字或符号"
+    ],
+    "default_reuse": false,
+    "rule": "上述元素属于原图主题内容，不属于STYLE DNA。主题迁移时必须根据新主题重新设计主体、道具、服装、场景和动作。"
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "visual_focus": "{{VISUAL_FOCUS}}",
+    "output_type": "painterly_narrative_illustration",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "orientation": "vertical",
+    "detail_level": "high"
+  },
+  "theme_adaptation_engine": {
+    "universal_theme_support": true,
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "subject_replacement": true,
+    "composition_adaptation": true,
+    "material_adaptation": true,
+    "adaptation_rules": [
+      "保持深青绿/橄榄绿与暖赭金/琥珀色的核心色彩关系。",
+      "保持明确方向性的暖光、冷色阴影和中高明暗反差。",
+      "保持高机位斜俯视或上方观察视角的空间组织倾向。",
+      "保持密集层叠、斜向穿插和清晰的视觉主次。",
+      "保持几何化数字厚涂、宽幅不规则笔触和哑光表面。",
+      "根据新主题重新设计人物、物体、工具、建筑和环境。",
+      "不得把原图的头巾、搅拌动作、食物碗盘或具体服装带入新主题。",
+      "主体和关键动作必须容易识别，背景细节不得压过主体。",
+      "让光线、色彩、材质和构图共同服务于新主题叙事。"
+    ],
+    "theme_adaptation": {
+      "human": "以人物动作和手部行为作为叙事焦点，使用厚涂造型、深青绿阴影和暖赭金受光。",
+      "traditional_craft": "突出手工工具、材料纹理、制作动作和工作空间，保持斜俯视与密集层叠。",
+      "architecture": "以建筑结构、石材、庭院和人物活动组织深度，暖金色照亮结构，深青绿建立阴影层次。",
+      "animal": "保持动物轮廓与动作可辨，使用厚涂笔触和环境色反射塑造体积。",
+      "food": "可以表现食物，但必须根据新主题重新设计器皿和构图，不复制原图摆盘。",
+      "nature": "以植物、地貌和自然物件构成层叠空间，维持暖光与深冷阴影。",
+      "object": "用斜向构图、近景放大和材质笔触突出物件的使用痕迹与叙事功能。",
+      "other": "分析主题语义，自主选择最能体现行动与环境关系的叙事构图。"
+    }
+  },
+  "generation_control": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "model_specific_parameters": {}
+  },
+  "negative_prompt": [
+    "不要转为摄影写实或光滑3D渲染。",
+    "不要丢失深青绿/橄榄绿与暖赭金/琥珀色的冷暖关系。",
+    "避免均匀平光和没有方向性的照明。",
+    "避免过度干净、稀疏、缺少环境层次的构图。",
+    "避免无笔触的平滑渐变和塑料质感。",
+    "避免所有区域同等清晰、同等精细。",
+    "不要机械复制原图头巾、人物服装、搅拌动作、碗盘和食物。",
+    "不要让背景细节压过新主题的主体和关键动作。",
+    "避免把新主题强行变成厨房或食物制作场景。"
+  ],
+  "validation": {
+    "scoring_weights": {
+      "style_fidelity": 25,
+      "color_and_lighting": 25,
+      "composition_and_depth": 20,
+      "painting_language_and_materials": 20,
+      "theme_adaptability": 10
+    },
+    "cross_theme_stability": "tested_initial_two_theme",
+    "test_records": [
+      {
+        "theme": "传统工艺",
+        "output_title": "织梦工坊：织机与彩毯",
+        "output_asset": "织梦工坊：织机与彩毯.png",
+        "dimensions": "941x1672",
+        "aspect_ratio": "9:16",
+        "result": "preliminary_pass",
+        "observed_consistency": "保留深青绿环境、暖赭金受光、斜俯视层叠空间和厚涂笔触；主体改为织工、织机、纱线与彩毯。"
+      },
+      {
+        "theme": "古老建筑与人物",
+        "output_title": "古迹庭院中的石刻修复者",
+        "output_asset": "古迹庭院中的石刻修复者.png",
+        "dimensions": "941x1672",
+        "aspect_ratio": "9:16",
+        "result": "preliminary_pass",
+        "observed_consistency": "保留深青绿阴影、暖金色石材受光、斜向层叠空间和绘画化笔触；主体改为古迹庭院、石刻修复者与建筑细节。"
+      }
+    ],
+    "acceptance_rule": "在主题识别清晰的前提下，持续保留深青绿与暖赭金的色彩身份、方向性暖光、斜俯视层叠构图和几何化厚涂语言。",
+    "status_note": "已完成两个不同主题的初步生成测试；当前状态为tested，不代表已达到stable。"
+  }
+}

@@ -1,38 +1,46 @@
 # STYLE Library｜风格档案库
 
-本目录保存经过VSCF-Pro提取的独立STYLE DNA。
+本目录保存经过 VSCF-Pro 提取的独立 STYLE DNA。每个风格档案使用永久编号和中文风格名称，便于直接从目录名识别风格。
 
 ## 命名规则
 
-风格档案文件夹统一使用「永久编号_中文风格名称」格式。浏览目录时，可直接通过中文名称识别风格；STYLE编号作为唯一身份ID，不因文件夹改名而改变。
+统一采用「STYLE编号_中文风格名称」格式。STYLE编号是唯一身份ID，不因中文名称调整而改变。
 
-```text
-STYLE_001_中文风格名称/
+## 档案结构
+
+~~~text
+STYLE_XXX_中文风格名称/
 ├── style-profile.json
 ├── prompt-cn.json
 ├── prompt-en.json
 ├── prompt-simple-cn.md
 ├── prompt-natural-language.md
 └── validation/
-```
+    └── cross-theme-tests.md
+~~~
 
-例如：
+## 已收录风格
 
-- `STYLE_001_明亮通透的幻想环境绘画/`
-- `STYLE_002_高对比红色概念摄影海报/`
+| STYLE ID | 中文名称 | 英文名称 | 状态 | 识别锚点 |
+|---|---|---|---|---|
+| STYLE_001 | 明亮通透的幻想环境绘画 | Luminous Painterly Fantasy Illustration | provisional | 蓝绿明亮调、柔和自然光、空气透视、层叠空间、数字绘画笔触 |
+| STYLE_002 | 高对比红色概念摄影海报 | High-Contrast Red Conceptual Editorial Poster | provisional | 红色主导、俯视摄影、强方向性阴影、非对称现代主义排版 |
+| STYLE_003 | 暖赭金与深青绿叙事厚涂插画 | Warm Ochre & Deep Teal Painterly Narrative Illustration | tested | 深青绿与暖赭金、方向性暖光、斜俯视层叠空间、几何化厚涂 |
+| STYLE_004 | 极简肌理纸片拼贴插画 | Minimalist Textured Paper-Cut Collage Illustration | tested | 钴蓝纸纹背景、有机几何剪纸、纯色色块、全画面纸张颗粒、大留白 |
 
 ## 档案状态
 
-- provisional：初步提取，尚待用户审核；
-- reviewed：关键字段已由用户审核；
-- tested：已完成真实生成和跨主题测试；
-- stable：多样本、多主题验证稳定。
+- provisional：初步提取，尚未完成跨主题测试。
+- reviewed：关键字段已由用户审核。
+- tested：已完成实际生成和至少两个不同主题的初步迁移测试。
+- stable：在多参考图、多主题及适用模型条件下完成更充分的稳定性验证。
 
 ## 管理规则
 
-1. 每种风格独立编号。
-2. 不同风格不得合并成一个档案。
-3. 主题变化不创建新风格ID。
-4. 核心DNA变化时升级档案版本。
-5. 原始参考图默认不入库；保存前需确认。
-6. 文件夹名称采用「STYLE编号_中文风格名称」；修改中文名称不得改变STYLE编号或风格DNA。
+1. 每种风格独立编号，不同风格不得合并。
+2. 主题变化不创建新风格ID。
+3. 核心 DNA 变化时升级档案版本并记录原因。
+4. 四种提示词必须从同一份风格档案派生。
+5. 原始参考图默认不入库；保存前需另行确认来源、版权和存储范围。
+6. 测试输出默认保存在素材库，仓库内保存测试记录和文件信息；如需将图片资产一并纳入仓库，应单独确认。
+7. 文件夹名称采用「STYLE编号_中文风格名称」；修改中文名称不得改变 STYLE ID 或风格 DNA。

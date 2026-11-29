@@ -1,14 +1,24 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜新增 STYLE_003 与 STYLE_004 风格档案
+- 新增 STYLE_003「暖赭金与深青绿叙事厚涂插画」，保留永久编号 STYLE_003_DeepTeal_Ochre_Painterly_Narrative。
+- 新增 STYLE_004「极简肌理纸片拼贴插画」，profile_id 为 STYLE_004_Minimalist_Textured_Paper_Cut_Collage。
+- 两个档案均新增 style-profile.json、中文JSON提示词、英文JSON提示词、中文简易提示词、自然语言提示词和跨主题验证记录。
+- STYLE_003 记录「传统工艺」与「古老建筑与人物」两项9:16迁移测试。
+- STYLE_004 记录「城市自行车」与「水果静物」两项迁移测试。
+- 两个档案状态登记为 tested；尚不标记 stable。
+- 更新 profiles/README.md 与模块 README 目录树。
+- 原始参考图和生成测试图未复制到仓库；验证目录保存测试主题、文件名、尺寸（已知时）和视觉观察。
+
 ## 2026-11-26｜通用JSON模板文件中文命名
-- 将 `style-profile.template.json` 重命名为 `01_风格档案创建模板_STYLE_PROFILE.json`。
-- 将 `theme-input.template.json` 重命名为 `02_主题迁移输入模板_THEME_INPUT.json`。
+- 将 style-profile.template.json 重命名为 01_风格档案创建模板_STYLE_PROFILE.json。
+- 将 theme-input.template.json 重命名为 02_主题迁移输入模板_THEME_INPUT.json。
 - 保留两个模板原有JSON字段和功能区别，不将通用模板绑定到单一STYLE档案。
 - 更新模块README目录树，并补充两个模板的职责说明。
 
 ## 2026-11-26｜风格档案目录中文命名
-- 将 `STYLE_001_Luminous_Painterly_Fantasy/` 重命名为 `STYLE_001_明亮通透的幻想环境绘画/`。
-- 将 `STYLE_002_Conceptual_Red_Editorial/` 重命名为 `STYLE_002_高对比红色概念摄影海报/`。
+- 将 STYLE_001_Luminous_Painterly_Fantasy/ 重命名为 STYLE_001_明亮通透的幻想环境绘画/。
+- 将 STYLE_002_Conceptual_Red_Editorial/ 重命名为 STYLE_002_高对比红色概念摄影海报/。
 - 保留STYLE_001、STYLE_002永久编号及原有JSON档案内容，不修改风格DNA。
 - 同步更新模块README目录树和风格档案库命名规则。
 
