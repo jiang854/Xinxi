@@ -1,4 +1,4 @@
-# STYLE Library｜风格档案库
+# STYLE Library｜风格档案库-提示词Json
 
 本目录保存经过 VSCF-Pro 提取的独立 STYLE DNA。每个风格档案使用永久编号和中文风格名称，便于直接从目录名识别风格。
 
