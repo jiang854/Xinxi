@@ -62,7 +62,7 @@ VSCF:EXPORT
 1. 上传原始风格参考图。
 2. 使用 `VSCF:CLONE`。
 3. 审核AI生成的STYLE DNA，纠正错误或确认推断。
-4. **图鉴预览自动归档：** STYLE ID 确定后，系统自动生成该源例图的JPEG缩略图，保存到 `reference-images/gallery-thumbnails/`，并嵌入 `reference-images/REFERENCE_GALLERY.md` 对应条目；不需要再次确认。若要将原始高清图也长期存入对应STYLE子目录，则仍按用户确认的来源、使用权限和存储范围执行。
+4. **图鉴预览自动归档：** STYLE ID确定后，系统自动生成该源例图的JPEG缩略图，保存到模块根目录的 `gallery-thumbnails/`，并嵌入根目录的 `REFERENCE_GALLERY.md`；不需要再次确认。仓库默认只保留预览图，不归档原始全分辨率图片。
 5. 将确认后的档案保存为 `profiles/STYLE_xxx_中文风格名称/`。
 6. 上传新主题或描述新主题。
 7. 使用 `VSCF:TRANSFER` 或 `VSCF:EXPAND`。

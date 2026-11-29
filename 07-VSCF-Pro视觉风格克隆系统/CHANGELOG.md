@@ -1,5 +1,12 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜将图鉴迁移至模块根目录并删除 reference-images
+- 将 `REFERENCE_GALLERY.md` 从 `reference-images/` 移至 VSCF-Pro 模块根目录。
+- 将四张STYLE预览缩略图移至模块根目录的 `gallery-thumbnails/`。
+- 删除旧 `reference-images/` 文件夹及其中的索引、STYLE子目录说明文件和缩略图副本。
+- 更新 README、MASTER SYSTEM PROMPT、START_HERE、系统架构、风格提取工作流和 profiles 索引中的路径。
+- 后续新克隆源例图仍自动生成预览并写入根目录图鉴；仓库默认不保存原始全分辨率图片，跨主题测试图仍归入对应档案的 validation。
+
 ## 2026-11-29｜设定克隆源例图自动生成预览并更新总览图鉴
 - 更新 MASTER SYSTEM PROMPT、风格提取工作流、启动入口和模块README。
 - 用户将图片明确作为克隆源例图提交且STYLE ID确定后，自动生成JPEG预览缩略图并写入 `reference-images/gallery-thumbnails/`。

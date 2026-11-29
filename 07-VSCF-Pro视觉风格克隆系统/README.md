@@ -1,6 +1,6 @@
 # VSCF-Pro｜视觉风格克隆系统
 
-**版本：** 1.2（参考例图库）  
+**版本：** 1.3（根目录图鉴）  
 **英文名称：** Visual Style Cloning Framework — Professional  
 **模块定位：** Xinxi 知识库中的独立视觉风格提取、结构化建模、主题迁移与提示词复用工具。
 
@@ -15,7 +15,7 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 - 风格迁移、主题扩展、主题变更；
 - 风格一致性校验与偏差诊断；
 - 风格档案编号、版本管理和复用；
-- 原始风格参考例图按 STYLE ID 独立归档。
+- 风格参考图鉴按 STYLE ID 自动维护，保存便于浏览的预览缩略图。
 
 > 核心原则：迁移视觉生成规则，不机械复制参考图中的具体内容。
 
@@ -33,9 +33,7 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 风格档案索引：[profiles/README.md](profiles/README.md)。
 
-参考例图库索引：[reference-images/README.md](reference-images/README.md)。
-
-原始参考例图总览：[reference-images/REFERENCE_GALLERY.md](reference-images/REFERENCE_GALLERY.md)，集中查看各STYLE的预览图。
+风格参考图鉴：[REFERENCE_GALLERY.md](REFERENCE_GALLERY.md)，集中查看各STYLE的预览图。
 
 ## 3. 目录结构
 
@@ -50,6 +48,10 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 ├── QUICK_COMMANDS.md
 ├── REPO_INTEGRATION_PATCH.md
 ├── CHANGELOG.md
+├── REFERENCE_GALLERY.md
+├── gallery-thumbnails/
+│   ├── STYLE_xxx_参考例图_01.jpg
+│   └── ...
 ├── workflows/
 │   ├── 01-风格提取.md
 │   ├── 02-主题迁移.md
@@ -58,16 +60,6 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 ├── templates/
 │   ├── 01_风格档案创建模板_STYLE_PROFILE.json
 │   └── 02_主题迁移输入模板_THEME_INPUT.json
-├── reference-images/
-│   ├── README.md
-│   ├── REFERENCE_GALLERY.md
-│   ├── gallery-thumbnails/
-│   │   ├── STYLE_xxx_参考例图_01.jpg
-│   │   └── ...
-│   ├── STYLE_001_明亮通透的幻想环境绘画/
-│   ├── STYLE_002_高对比红色概念摄影海报/
-│   ├── STYLE_003_暖赭金与深青绿叙事厚涂插画/
-│   └── STYLE_004_极简肌理纸片拼贴插画/
 └── profiles/
     ├── README.md
     ├── STYLE_001_明亮通透的幻想环境绘画/
@@ -99,16 +91,15 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 这两个文件都是系统级通用模板，不分别对应某一个STYLE档案。所有风格档案共用风格档案创建模板；所有主题迁移任务共用主题迁移输入模板。
 
-## 5. 参考例图与测试图管理
+## 5. 风格图鉴与测试图管理
 
-- `reference-images/` 按 STYLE ID 保存原始被克隆例图；跨主题生成图不得混入。
-- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且该图已归属到一个 STYLE ID 后，自动生成轻量预览缩略图，保存到 `reference-images/gallery-thumbnails/`，并将图片嵌入 `reference-images/REFERENCE_GALLERY.md` 对应风格条目；不需要再次询问是否加入图鉴。
-- 同一 STYLE 新增多张源例图时，按 `01、02、03...` 递增编号，追加预览和说明，不覆盖已有图鉴条目或缩略图。
-- 新 STYLE 建档时，在图鉴中按编号顺序新增风格标题、预览图、图片信息和档案链接。
-- 图鉴预览默认生成适合快速浏览的 JPEG 缩略图；原始高清图片格式不因生成预览而改变。
-- **预览图自动入图鉴不等于自动归档原始高清图。** 原始图片写入对应 STYLE 源图目录，仍按用户确认的来源、使用权限和存储范围执行。
-- 跨主题生成结果及其评估记录继续存放在对应档案的 `validation/` 中。
-- 不得把未提供、无法读取或未实际写入仓库的图片伪装成已归档素材；若当前无法生成或提交预览，应明确说明。
+- 图鉴文档统一位于模块根目录：`REFERENCE_GALLERY.md`。
+- 图鉴预览缩略图统一位于模块根目录：`gallery-thumbnails/`，按 `STYLE_xxx_参考例图_序号.jpg` 命名。
+- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且STYLE ID已确定，自动生成轻量JPEG预览，保存到 `gallery-thumbnails/`，并嵌入 `REFERENCE_GALLERY.md` 对应风格条目；无需再次询问。
+- 同一STYLE新增例图时按01、02、03……递增编号；新STYLE按编号顺序新增条目，不覆盖历史预览。
+- 仓库默认只保存图鉴预览缩略图和风格档案，不再建立独立的原始例图归档目录；原始上传图片不因生成预览而自动写入仓库。
+- 跨主题生成结果及其评估记录存放在对应档案的 `validation/` 中，不得加入原始参考图鉴。
+- 不得把未提供、无法读取或未实际写入仓库的图片伪装成已归档素材；如预览生成或提交失败，应明确说明。
 
 ## 6. 证据与质量边界
 
