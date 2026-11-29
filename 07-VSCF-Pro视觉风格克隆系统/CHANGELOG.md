@@ -1,5 +1,13 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜新增按STYLE编号关联的参考例图库
+- 在模块根目录新增 `reference-images/`，用于存放原始被克隆例图，与 `profiles/` 风格档案库分开管理。
+- 为 STYLE_001 至 STYLE_004 建立与档案编号一一对应的图片子目录。
+- 新增参考例图库索引和各STYLE目录说明，统一图片命名规则：`STYLE_xxx_参考例图_01.png`。
+- 明确原始参考例图与跨主题生成测试图分开存放；测试输出仍归入对应档案的 `validation/`。
+- 同步更新模块 README、启动入口、系统架构、MASTER SYSTEM PROMPT、风格提取工作流和 profiles 索引。
+- 本次提交仅建立目录、索引和归档规则，不自动复制历史图片；实际图片需按来源和使用权限确认后再归档。
+
 ## 2026-11-29｜新增 STYLE_003 与 STYLE_004 风格档案
 - 新增 STYLE_003「暖赭金与深青绿叙事厚涂插画」，保留永久编号 STYLE_003_DeepTeal_Ochre_Painterly_Narrative。
 - 新增 STYLE_004「极简肌理纸片拼贴插画」，profile_id 为 STYLE_004_Minimalist_Textured_Paper_Cut_Collage。
@@ -20,7 +28,7 @@
 - 将 STYLE_001_Luminous_Painterly_Fantasy/ 重命名为 STYLE_001_明亮通透的幻想环境绘画/。
 - 将 STYLE_002_Conceptual_Red_Editorial/ 重命名为 STYLE_002_高对比红色概念摄影海报/。
 - 保留STYLE_001、STYLE_002永久编号及原有JSON档案内容，不修改风格DNA。
-- 同步更新模块README目录树和风格档案库命名规则。
+- 同步更新模块README目录树和风格档案命名规则。
 
 ## 1.0｜审核版
 - 建立VSCF-Pro独立视觉风格克隆模块。
