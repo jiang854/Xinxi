@@ -62,7 +62,7 @@ VSCF:EXPORT
 1. 上传原始风格参考图。
 2. 使用 `VSCF:CLONE`。
 3. 审核AI生成的STYLE DNA，纠正错误或确认推断。
-4. 确认需要归档的原始例图后，将图片保存到 `reference-images/STYLE_xxx_中文风格名称/`，文件名使用 `STYLE_xxx_参考例图_01.png` 等格式。
+4. **图鉴预览自动归档：** STYLE ID 确定后，系统自动生成该源例图的JPEG缩略图，保存到 `reference-images/gallery-thumbnails/`，并嵌入 `reference-images/REFERENCE_GALLERY.md` 对应条目；不需要再次确认。若要将原始高清图也长期存入对应STYLE子目录，则仍按用户确认的来源、使用权限和存储范围执行。
 5. 将确认后的档案保存为 `profiles/STYLE_xxx_中文风格名称/`。
 6. 上传新主题或描述新主题。
 7. 使用 `VSCF:TRANSFER` 或 `VSCF:EXPAND`。
@@ -77,3 +77,4 @@ VSCF:EXPORT
 - 未经用户明确要求，不复用参考图的品牌名称、原文案、人物身份或受版权保护的具体内容。
 - 每次调用都应说明本次实际读取了哪些风格档案；如果AI无法访问仓库，应要求用户上传相应文件，不得假装已读取。
 - 原始参考例图与生成测试图必须分开归档；不能把生成测试图登记为风格源例图。
+- 每次新的克隆源例图都要自动追加预览到 `REFERENCE_GALLERY.md`；同一STYLE按序号递增，不覆盖历史预览。

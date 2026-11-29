@@ -1,5 +1,12 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜设定克隆源例图自动生成预览并更新总览图鉴
+- 更新 MASTER SYSTEM PROMPT、风格提取工作流、启动入口和模块README。
+- 用户将图片明确作为克隆源例图提交且STYLE ID确定后，自动生成JPEG预览缩略图并写入 `reference-images/gallery-thumbnails/`。
+- 自动将预览嵌入 `reference-images/REFERENCE_GALLERY.md` 对应STYLE条目；新增例图按序号递增，不覆盖旧图。
+- 明确预览图自动入图鉴与原始高清图归档是两项不同操作；原图归档仍遵循用户确认的来源、使用权限和存储范围。
+- 明确生成测试图不得进入原始参考例图库。
+
 ## 2026-11-29｜新增 STYLE_001—STYLE_004 原始参考例图总览页
 - 新增 `reference-images/REFERENCE_GALLERY.md`，在一个 GitHub 页面集中查看四个STYLE档案的例图预览、编号、风格名称、原始尺寸和档案链接。
 - 新增 `reference-images/gallery-thumbnails/` 下四张对应STYLE编号的轻量预览图。

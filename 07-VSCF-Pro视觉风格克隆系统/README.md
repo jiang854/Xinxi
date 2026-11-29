@@ -35,6 +35,8 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 参考例图库索引：[reference-images/README.md](reference-images/README.md)。
 
+原始参考例图总览：[reference-images/REFERENCE_GALLERY.md](reference-images/REFERENCE_GALLERY.md)，集中查看各STYLE的预览图。
+
 ## 3. 目录结构
 
 ~~~text
@@ -58,6 +60,10 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 │   └── 02_主题迁移输入模板_THEME_INPUT.json
 ├── reference-images/
 │   ├── README.md
+│   ├── REFERENCE_GALLERY.md
+│   ├── gallery-thumbnails/
+│   │   ├── STYLE_xxx_参考例图_01.jpg
+│   │   └── ...
 │   ├── STYLE_001_明亮通透的幻想环境绘画/
 │   ├── STYLE_002_高对比红色概念摄影海报/
 │   ├── STYLE_003_暖赭金与深青绿叙事厚涂插画/
@@ -95,12 +101,14 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 ## 5. 参考例图与测试图管理
 
-- 原始被克隆例图统一存放在 `reference-images/`，并按 STYLE ID 建立对应子文件夹。
-- 例图目录与 `profiles/` 中的同编号风格档案一一对应。
-- 文件名采用 `STYLE_001_参考例图_01.png` 格式；同一风格增加参考图时递增序号，保留原始图片格式。
-- `reference-images/` 只存放用于提取风格DNA的原始参考例图，不存放主题迁移生成图。
+- `reference-images/` 按 STYLE ID 保存原始被克隆例图；跨主题生成图不得混入。
+- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且该图已归属到一个 STYLE ID 后，自动生成轻量预览缩略图，保存到 `reference-images/gallery-thumbnails/`，并将图片嵌入 `reference-images/REFERENCE_GALLERY.md` 对应风格条目；不需要再次询问是否加入图鉴。
+- 同一 STYLE 新增多张源例图时，按 `01、02、03...` 递增编号，追加预览和说明，不覆盖已有图鉴条目或缩略图。
+- 新 STYLE 建档时，在图鉴中按编号顺序新增风格标题、预览图、图片信息和档案链接。
+- 图鉴预览默认生成适合快速浏览的 JPEG 缩略图；原始高清图片格式不因生成预览而改变。
+- **预览图自动入图鉴不等于自动归档原始高清图。** 原始图片写入对应 STYLE 源图目录，仍按用户确认的来源、使用权限和存储范围执行。
 - 跨主题生成结果及其评估记录继续存放在对应档案的 `validation/` 中。
-- 归档原始图片前，确认图片来源、使用权限和存储范围；不得把未提供或无法访问的图片伪装成已入库素材。
+- 不得把未提供、无法读取或未实际写入仓库的图片伪装成已归档素材；若当前无法生成或提交预览，应明确说明。
 
 ## 6. 证据与质量边界
 
