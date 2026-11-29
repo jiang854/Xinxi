@@ -1,6 +1,6 @@
 # VSCF-Pro｜视觉风格克隆系统
 
-**版本：** 1.3（根目录图鉴）  
+**版本：** 1.4（中文目录）  
 **英文名称：** Visual Style Cloning Framework — Professional  
 **模块定位：** Xinxi 知识库中的独立视觉风格提取、结构化建模、主题迁移与提示词复用工具。
 
@@ -31,7 +31,7 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 标准调用口令：[QUICK_COMMANDS.md](QUICK_COMMANDS.md)。
 
-风格档案索引：[profiles/README.md](profiles/README.md)。
+风格档案索引：[风格档案库/README.md](风格档案库/README.md)。
 
 风格参考图鉴：[REFERENCE_GALLERY.md](REFERENCE_GALLERY.md)，集中查看各STYLE的预览图。
 
@@ -49,18 +49,18 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 ├── REPO_INTEGRATION_PATCH.md
 ├── CHANGELOG.md
 ├── REFERENCE_GALLERY.md
-├── gallery-thumbnails/
+├── 图鉴预览图/
 │   ├── STYLE_xxx_参考例图_01.jpg
 │   └── ...
-├── workflows/
+├── 工作流程/
 │   ├── 01-风格提取.md
 │   ├── 02-主题迁移.md
 │   ├── 03-主题扩展.md
 │   └── 04-风格校验.md
-├── templates/
+├── 通用模板/
 │   ├── 01_风格档案创建模板_STYLE_PROFILE.json
 │   └── 02_主题迁移输入模板_THEME_INPUT.json
-└── profiles/
+└── 风格档案库/
     ├── README.md
     ├── STYLE_001_明亮通透的幻想环境绘画/
     │   └── style-profile.json
@@ -94,8 +94,8 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 ## 5. 风格图鉴与测试图管理
 
 - 图鉴文档统一位于模块根目录：`REFERENCE_GALLERY.md`。
-- 图鉴预览缩略图统一位于模块根目录：`gallery-thumbnails/`，按 `STYLE_xxx_参考例图_序号.jpg` 命名。
-- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且STYLE ID已确定，自动生成轻量JPEG预览，保存到 `gallery-thumbnails/`，并嵌入 `REFERENCE_GALLERY.md` 对应风格条目；无需再次询问。
+- 图鉴预览缩略图统一位于模块根目录：`图鉴预览图/`，按 `STYLE_xxx_参考例图_序号.jpg` 命名。
+- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且STYLE ID已确定，自动生成轻量JPEG预览，保存到 `图鉴预览图/`，并嵌入 `REFERENCE_GALLERY.md` 对应风格条目；无需再次询问。
 - 同一STYLE新增例图时按01、02、03……递增编号；新STYLE按编号顺序新增条目，不覆盖历史预览。
 - 仓库默认只保存图鉴预览缩略图和风格档案，不再建立独立的原始例图归档目录；原始上传图片不因生成预览而自动写入仓库。
 - 跨主题生成结果及其评估记录存放在对应档案的 `validation/` 中，不得加入原始参考图鉴。

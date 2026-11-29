@@ -1,5 +1,13 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜将英文目录名称统一改为中文
+- `gallery-thumbnails/` 更名为 `图鉴预览图/`。
+- `profiles/` 更名为 `风格档案库/`。
+- `templates/` 更名为 `通用模板/`。
+- `workflows/` 更名为 `工作流程/`。
+- 同步更新系统入口、架构文档、跨平台指南、风格图鉴、风格提取工作流和风格档案索引中的目录路径。
+- 保留所有 `README.md` 文件名、STYLE编号、档案内容、模板内容、工作流内容及四张图鉴预览图。
+
 ## 2026-11-29｜将图鉴迁移至模块根目录并删除 reference-images
 - 将 `REFERENCE_GALLERY.md` 从 `reference-images/` 移至 VSCF-Pro 模块根目录。
 - 将四张STYLE预览缩略图移至模块根目录的 `gallery-thumbnails/`。
