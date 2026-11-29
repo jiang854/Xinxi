@@ -68,6 +68,7 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 - [CASE-0001｜兵马俑制作工艺信息图](05-流程图型-Process/案例/CASE-0001-兵马俑制作工艺信息图/README.md)
 - [CASE-0002｜Power Centers of the Fortune 500](07-地标型-Location/案例/CASE-0002-Fortune500都市圈营收分布/README.md)
 - [CASE-0003｜Our Process 曲线式反馈流程信息图](05-流程图型-Process/案例/CASE-0003-Our-Process-曲线流程信息图/README.md)
+- [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)
 
 ## 六、持续维护
 
