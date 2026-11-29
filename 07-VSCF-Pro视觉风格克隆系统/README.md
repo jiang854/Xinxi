@@ -21,34 +21,34 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 ## 2. 快速入口
 
-第一次使用：阅读 [START_HERE.md](START_HERE.md)。
+第一次使用：阅读 [使用入门.md](使用入门.md)。
 
-执行引擎：[MASTER_SYSTEM_PROMPT.md](MASTER_SYSTEM_PROMPT.md)。
+执行引擎：[主系统提示词.md](主系统提示词.md)。
 
-系统方法：[SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md)。
+系统方法：[系统架构说明.md](系统架构说明.md)。
 
-跨平台配置：[INTEGRATION_GUIDE.md](INTEGRATION_GUIDE.md)。
+跨平台配置：[集成指南.md](集成指南.md)。
 
-标准调用口令：[QUICK_COMMANDS.md](QUICK_COMMANDS.md)。
+标准调用口令：[快速调用指令.md](快速调用指令.md)。
 
 风格档案索引：[风格档案库/README.md](风格档案库/README.md)。
 
-风格参考图鉴：[REFERENCE_GALLERY.md](REFERENCE_GALLERY.md)，集中查看各STYLE的预览图。
+风格参考图鉴：[风格参考图鉴.md](风格参考图鉴.md)，集中查看各STYLE的预览图。
 
 ## 3. 目录结构
 
 ~~~text
 07-VSCF-Pro视觉风格克隆系统/
 ├── README.md
-├── START_HERE.md
-├── MASTER_SYSTEM_PROMPT.md
-├── SYSTEM_ARCHITECTURE.md
-├── JSON_SCHEMA.json
-├── INTEGRATION_GUIDE.md
-├── QUICK_COMMANDS.md
-├── REPO_INTEGRATION_PATCH.md
-├── CHANGELOG.md
-├── REFERENCE_GALLERY.md
+├── 使用入门.md
+├── 主系统提示词.md
+├── 系统架构说明.md
+├── JSON结构规范.json
+├── 集成指南.md
+├── 快速调用指令.md
+├── 仓库整合说明.md
+├── 更新日志.md
+├── 风格参考图鉴.md
 ├── 图鉴预览图/
 │   ├── STYLE_xxx_参考例图_01.jpg
 │   └── ...
@@ -63,23 +63,23 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 └── 风格档案库/
     ├── README.md
     ├── STYLE_001_明亮通透的幻想环境绘画/
-    │   └── style-profile.json
+    │   └── 风格档案.json
     ├── STYLE_002_高对比红色概念摄影海报/
-    │   └── style-profile.json
+    │   └── 风格档案.json
     ├── STYLE_003_暖赭金与深青绿叙事厚涂插画/
-    │   ├── style-profile.json
-    │   ├── prompt-cn.json
-    │   ├── prompt-en.json
-    │   ├── prompt-simple-cn.md
-    │   ├── prompt-natural-language.md
-    │   └── validation/cross-theme-tests.md
+    │   ├── 风格档案.json
+    │   ├── 中文提示词.json
+    │   ├── 英文提示词.json
+    │   ├── 中文简易提示词.md
+    │   ├── 自然语言提示词.md
+    │   └── 验证记录/跨主题测试记录.md
     └── STYLE_004_极简肌理纸片拼贴插画/
-        ├── style-profile.json
-        ├── prompt-cn.json
-        ├── prompt-en.json
-        ├── prompt-simple-cn.md
-        ├── prompt-natural-language.md
-        └── validation/cross-theme-tests.md
+        ├── 风格档案.json
+        ├── 中文提示词.json
+        ├── 英文提示词.json
+        ├── 中文简易提示词.md
+        ├── 自然语言提示词.md
+        └── 验证记录/跨主题测试记录.md
 ~~~
 
 ## 4. 两种通用模板的用途
@@ -93,12 +93,12 @@ VSCF-Pro 将参考图中的可观察视觉规律转化为可复用的风格档�
 
 ## 5. 风格图鉴与测试图管理
 
-- 图鉴文档统一位于模块根目录：`REFERENCE_GALLERY.md`。
+- 图鉴文档统一位于模块根目录：`风格参考图鉴.md`。
 - 图鉴预览缩略图统一位于模块根目录：`图鉴预览图/`，按 `STYLE_xxx_参考例图_序号.jpg` 命名。
-- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且STYLE ID已确定，自动生成轻量JPEG预览，保存到 `图鉴预览图/`，并嵌入 `REFERENCE_GALLERY.md` 对应风格条目；无需再次询问。
+- **自动图鉴规则：** 每当用户明确将图片作为新的风格克隆源例图提交，且STYLE ID已确定，自动生成轻量JPEG预览，保存到 `图鉴预览图/`，并嵌入 `风格参考图鉴.md` 对应风格条目；无需再次询问。
 - 同一STYLE新增例图时按01、02、03……递增编号；新STYLE按编号顺序新增条目，不覆盖历史预览。
 - 仓库默认只保存图鉴预览缩略图和风格档案，不再建立独立的原始例图归档目录；原始上传图片不因生成预览而自动写入仓库。
-- 跨主题生成结果及其评估记录存放在对应档案的 `validation/` 中，不得加入原始参考图鉴。
+- 跨主题生成结果及其评估记录存放在对应档案的 `验证记录/` 中，不得加入原始参考图鉴。
 - 不得把未提供、无法读取或未实际写入仓库的图片伪装成已归档素材；如预览生成或提交失败，应明确说明。
 
 ## 6. 证据与质量边界

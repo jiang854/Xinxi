@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/jiang854/Xinxi/blob/main/07-VSCF-Pro视觉风格克隆系统/JSON_SCHEMA.json",
+  "$id": "https://github.com/jiang854/Xinxi/blob/main/07-VSCF-Pro视觉风格克隆系统/JSON结构规范.json",
   "title": "VSCF-Pro Style Profile",
   "type": "object",
   "required": [
