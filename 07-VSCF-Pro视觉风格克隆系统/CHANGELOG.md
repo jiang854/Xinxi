@@ -1,5 +1,14 @@
 # VSCF-Pro 变更记录
 
+## 2026-11-29｜新增 STYLE_001—STYLE_004 原始参考例图总览页
+- 新增 `reference-images/REFERENCE_GALLERY.md`，在一个 GitHub 页面集中查看四个STYLE档案的例图预览、编号、风格名称、原始尺寸和档案链接。
+- 新增 `reference-images/gallery-thumbnails/` 下四张对应STYLE编号的轻量预览图。
+- 更新 `reference-images/README.md`，将总览页设为快速浏览入口。
+- 预览图来自此前上传的原始参考图；为便于仓库页面快速加载，缩略图压缩为小尺寸JPEG。
+- 本次提交包含预览图，不包含四张原始全分辨率PNG；高清原图仍需单独上传到各自STYLE子目录。
+
+# VSCF-Pro 变更记录
+
 ## 2026-11-29｜新增按STYLE编号关联的参考例图库
 - 在模块根目录新增 `reference-images/`，用于存放原始被克隆例图，与 `profiles/` 风格档案库分开管理。
 - 为 STYLE_001 至 STYLE_004 建立与档案编号一一对应的图片子目录。
