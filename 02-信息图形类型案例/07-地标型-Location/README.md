@@ -5,3 +5,4 @@
 ## 当前案例
 
 - [CASE-0002｜Power Centers of the Fortune 500](./CASE-0002-Fortune500都市圈营收分布/README.md)
+- [CASE-0008｜Great Wall：长城主题地标信息图](./CASE-0008-GREAT-WALL长城主题信息图/README.md)
