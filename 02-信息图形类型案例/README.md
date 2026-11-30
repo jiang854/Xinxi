@@ -77,6 +77,7 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 - [CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md)
 - [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)
 - [CASE-0011｜Dog rules：2018狗年生肖主题信息图](01-混合型-Mixed-Charts/CASE-0011-DOG-RULES-2018-YEAR-OF-THE-DOG/README.md)
+- [CASE-0012｜TINY ALLEYWAYS / KAWARA：手绘街巷与屋瓦观察](14-手稿型-Hand-drawn/CASE-0012-TINY-ALLEYWAYS-KAWARA手绘街巷与屋瓦观察/README.md)
 
 ## 六、持续维护
 
