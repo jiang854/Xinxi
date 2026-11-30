@@ -104,3 +104,10 @@ ISOTYPE（International System of TYpographic Picture Education，国际图像�
 ## 新增边界案例｜CASE-0010 ZETDZ 青年人才定居问题信息图
 
 - [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](../02-信息图形类型案例/11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)：**不适用 / 证据不足**。作品出现人物图标、青年照片、地图标记和生活方式图标，但这些元素主要承担人物识别、位置提示或主题说明；当前没有证据表明它们构成标准化、可重复且以固定图符单位表达统计数量的ISOTYPE图像统计系统。不得仅凭统一风格的图标或重复人物符号就标记为ISOTYPE。
+
+
+## 新增边界案例｜CASE-0011 Dog rules
+
+[CASE-0011｜案例分析](../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0011-DOG-RULES-2018-YEAR-OF-THE-DOG/分析.md)
+
+**不标记为ISOTYPE。** 十二生肖小图标主要识别动物类别，人物肖像用于人物识别，幸运数字圆徽章直接显示数字；图面没有证据表明某个固定图符代表固定数量单位并按数量重复排列。不能仅凭图标重复或符号系统风格统一就认定为ISOTYPE数量统计。
