@@ -75,6 +75,7 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 - [CASE-0007｜肥胖大厦建成计划](12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md)
 - [CASE-0008｜Great Wall：长城主题地标信息图](07-地标型-Location/CASE-0008-GREAT-WALL长城主题信息图/README.md)
 - [CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md)
+- [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)
 
 ## 六、持续维护
 
