@@ -17,7 +17,7 @@
 - [分析.md｜A—E五维深度分析](./分析.md)
 - [原图来源.md｜出版来源、署名、版权与文件核验](./原图来源.md)
 - [数据字典.md｜面积字段、空间对象与证据边界](./数据字典.md)
-- **原图文件：** 当前对话上传的 PNG 已完成本地核验；公开再发布授权尚未明确确认，暂不复制到公开 GitHub 仓库。拟归档文件名：`原图-用户上传14.png`。
+- **仓库展示图：** [原图-用户上传14.jpg](./原图-用户上传14.jpg)（JPEG，95,864 bytes；Git blob SHA：`06592d082d984c6fb9aabb7ad198a27bd473de2d`），已上传并嵌入[分析.md](./分析.md)。当前对话原始 PNG 另有独立 SHA-256 记录；仓库 JPG 与 PNG 格式不同，不声明字节级一致。
 
 ## 分类判断
 
@@ -45,7 +45,7 @@
 - 图面署名：By Marcelo Duhalde；页脚为 Marcelo Duhalde, Andrew London / South China Morning Post。
 - 图面来源行：Sources: Subdivided Flat Residents Alliance。
 - 同主题在线视觉报道：[Life in Hong Kong’s shoebox housing, visually explained](https://multimedia.scmp.com/infographics/news/hong-kong/article/3180601/subdivided-flats/index.html)。
-- 当前上传图片：PNG，564 × 956 px，RGB，647,682 bytes；SHA-256：`0509b8e2711e25a2948ee054b8cff4fa67fec963dd52d171a1436ee353c5bd27`。
+- 当前对话原始图片：PNG，564 × 956 px，RGB，647,682 bytes；SHA-256：`0509b8e2711e25a2948ee054b8cff4fa67fec963dd52d171a1436ee353c5bd27`。仓库展示图为另行上传的 `原图-用户上传14.jpg`，文件信息见案例材料。
 - 原图公开再发布授权、面积测量方法、模型是否基于实地访问及背景统计文字的完整来源仍待核实。
 
 [返回三维型目录](../README.md)｜[返回全库案例索引](../../案例索引.md)
