@@ -102,7 +102,7 @@
 
 ## 新增设计案例｜CASE-0007 肥胖大厦建成计划
 
-[CASE-0007｜案例分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/分析.md)
+[CASE-0007｜案例分析](../../02-信息图形类型案例/12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/分析.md)
 
 可观察到的静态视觉组织线索：
 
