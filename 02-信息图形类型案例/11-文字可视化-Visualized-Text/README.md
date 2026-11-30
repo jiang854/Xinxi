@@ -6,6 +6,8 @@
 
 - [CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](./CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md) — 按用户指定归档于本目录；整体主表现类型判断为01混合型，文字可视化为重要的局部表现。
 
+- [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](./CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md) — 按用户最终确认归档于本目录；辅助表现包括混合型、地理空间、局部统计图表、摄影与示意图。
+
 ## 归档原则
 
 - 每个案例只保存一份；跨类型通过链接引用，不复制图像和分析文件。
