@@ -6,6 +6,8 @@
 
 - [CASE-0014｜Life in a shoebox：香港劏房空间可视化信息图](./CASE-0014-LIFE-IN-A-SHOEBOX香港劏房空间信息图/README.md) — 主表现类型为16三维型；04示意图型和06比较型为辅助标签。以开敞式轴测/拆解模型展示三种微型居住空间，并以小平面图定位局部单元。
 
+- [CASE-0015｜CCS Concrete：三维工业碳捕集与混凝土制造信息图](./CASE-0015-CCS-CONCRETE-INDUSTRIAL-SYSTEM三维工业碳捕集与混凝土制造信息图/README.md) — 以轴测工业设备与工厂模型为主要载体；01混合型、05流程图型为辅助，10单一图表型仅为局部数据图表。
+
 ## 跨类型交叉案例
 
 - [CASE-0008｜Great Wall：长城主题地标信息图](../07-地标型-Location/CASE-0008-GREAT-WALL长城主题信息图/README.md) — 主归档为07地标型；轴测/斜俯视场景是辅助三维表现。
