@@ -12,6 +12,6 @@
 
 - [CASE-0006｜HÁBITAT PLÁSTICO：海洋塑料污染信息图](../08-图片式-Photo-graphic/CASE-0006-HABITAT-PLASTICO海洋塑料污染信息图/README.md) — 辅助表现类型为混合型；主归档仍位于08图片式目录，本目录不重复保存。
 
-## 新增主归档案例｜CASE-0007 肥胖大厦建成计划
+## 跨类型交叉案例｜CASE-0007 肥胖大厦建成计划
 
-[CASE-0007｜肥胖大厦建成计划](./CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 中央人体剖面隐喻与外围地图、列表、放射图、网格和等级示意协同，主表现类型为混合型；解剖型、流程图型和手稿型为辅助标签。
+[CASE-0007｜肥胖大厦建成计划](../12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 主归档位于12解剖型目录；01混合型为辅助标签，本目录仅保留交叉引用，不重复存储案例文件。

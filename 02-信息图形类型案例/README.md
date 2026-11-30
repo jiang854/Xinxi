@@ -72,6 +72,7 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 - [CASE-0003｜Our Process 曲线式反馈流程信息图](05-流程图型-Process/CASE-0003-Our-Process-曲线流程信息图/README.md)
 - [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)
 - [CASE-0005｜The Nobel Prize in Chemistry 2021](01-混合型-Mixed-Charts/CASE-0005-Nobel-Prize-in-Chemistry-2021/README.md)
+- [CASE-0007｜肥胖大厦建成计划](12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md)
 
 ## 六、持续维护
 
@@ -85,4 +86,4 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 
 ## 新增案例｜CASE-0007 肥胖大厦建成计划
 
-[CASE-0007｜肥胖大厦建成计划](01-混合型-Mixed-Charts/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 以中央人体剖面隐喻为视觉锚点，组合食物与运动因素清单、世界地图、人群矩阵、放射分区图、体型等级示意和消化代谢注释；主表现类型为混合型，解剖型、流程图型、手稿型等为辅助。
+[CASE-0007｜肥胖大厦建成计划](12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 主归档为12解剖型；01混合型作为辅助标签，另含流程图型、手稿型、文本可视化与地理型等局部表现。
