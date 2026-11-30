@@ -61,7 +61,7 @@ Wertheimer (1923); Koffka (1935); Wagemans et al. (2012), https://doi.org/10.103
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 右侧鸟类目录按四个分类标题分组，每组四个条目在空间上相互靠近；组间通过留白和横向分隔线拉开距离。该案例可用于观察组内/组间间距如何共同承担分类导航。
 

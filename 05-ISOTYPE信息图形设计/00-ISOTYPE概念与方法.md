@@ -89,4 +89,4 @@ ISOTYPE（International System of TYpographic Picture Education，国际图像�
 
 ## 新增边界案例｜CASE-0004 MAP OF WOODNOTES
 
-- [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)：**不适用 / 证据不足**。图中右侧鸟类小图主要承担物种识别，中央树冠与径向图案承担声音属性的自然形态隐喻；当前没有证据表明鸟类小图构成标准化、重复且以固定图符单位表达数量的统计系统。因此不能仅因画面使用鸟类图标或重复圆形图案而标记为 ISOTYPE。原图和分析只保存在02混合型案例目录。
+- [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)：**不适用 / 证据不足**。图中右侧鸟类小图主要承担物种识别，中央树冠与径向图案承担声音属性的自然形态隐喻；当前没有证据表明鸟类小图构成标准化、重复且以固定图符单位表达数量的统计系统。因此不能仅因画面使用鸟类图标或重复圆形图案而标记为 ISOTYPE。原图和分析只保存在02混合型案例目录。

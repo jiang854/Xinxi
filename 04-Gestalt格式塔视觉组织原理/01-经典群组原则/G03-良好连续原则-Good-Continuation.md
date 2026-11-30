@@ -61,7 +61,7 @@ Wertheimer (1923); Wagemans et al. (2012), https://doi.org/10.1037/a0029333
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 中央树枝从径向核心向外分叉，枝干的方向和连续轮廓使视线能够沿枝条追踪。此处连续性首先是形态与视线引导，不等于真实时间顺序、因果路径或数据流。
 

@@ -61,7 +61,7 @@ Wertheimer (1923); Wagemans et al. (2012), https://doi.org/10.1037/a0029333
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 部分树冠中心的径向曼陀罗式图案呈现局部旋转/径向对称，形成稳定的视觉中心。该对称属于装饰性局部结构，不意味着树冠外轮廓、鸟类数据或两组对象数值相等。
 

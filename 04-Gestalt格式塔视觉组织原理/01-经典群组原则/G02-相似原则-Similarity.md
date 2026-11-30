@@ -61,7 +61,7 @@ Wertheimer (1923); Wagemans et al. (2012), https://doi.org/10.1037/a0029333
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 四组鸟类条目重复使用相近的行内结构；中央多个树冠单元共享圆形/径向组织方式。相似性建立系列感，但树冠的色彩和尺寸差异又帮助区分具体对象。
 

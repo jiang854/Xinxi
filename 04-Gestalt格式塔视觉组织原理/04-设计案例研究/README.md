@@ -59,7 +59,7 @@
 
 ## 六、跨模块案例引用｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 该图作为格式塔视觉组织的观察案例，原图与完整信息图分析只保存在02混合型案例目录。本模块不重复存储图片。可观察到：
 - **邻近：** 右侧鸟类条目在四个分类标题下分组排列；

@@ -61,7 +61,7 @@ Wagemans et al. (2012), https://doi.org/10.1037/a0029333
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 中央彩色树冠与细密枝干从浅色底面中突出，构成主要图形；大面积浅色留白承载顶部文字和右侧索引。树冠内部的高密度纹理在缩小显示时可能降低枝干和中心符号的局部辨识。
 

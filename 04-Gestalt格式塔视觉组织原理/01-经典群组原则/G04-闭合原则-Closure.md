@@ -61,7 +61,7 @@ Wertheimer (1923); Wagemans et al. (2012), https://doi.org/10.1037/a0029333
 
 ## 十二、案例观察｜CASE-0004 MAP OF WOODNOTES
 
-[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
+[CASE-0004 独立分析](../../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/分析.md)
 
 本案例的树冠大体形成可见的圆形/不规则封闭轮廓，但没有足够清晰的缺失轮廓或由读者补足的关键线索。因此不把它列为闭合原则的正向典型案例；仅可将树冠整体轮廓作为边界观察，不据此证明发生了知觉补全。
 
