@@ -1,6 +1,6 @@
 # 02｜信息图形类型案例
 
-本模块统一管理信息图形的表现类型、逐案分析、原图与数据资产。目录采用 **17 个表现类型文件夹 + 4 个根目录管理文件**。各类型按已确认的目录结构归档；其中 `01-混合型-Mixed-Charts` 的 `CASE-XXXX` 文件夹直接放在类型目录根目录，不另建“案例”子文件夹。
+本模块统一管理信息图形的表现类型、逐案分析、原图与数据资产。目录采用 **17 个表现类型文件夹 + 4 个根目录管理文件**。17 个类型文件夹统一采用同一归档层级：`CASE-XXXX-案例名称/` 直接放在对应类型目录根目录，不再设置“案例”中间子文件夹。
 
 ## 一、17 种信息图形表现类型
 
@@ -47,12 +47,12 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 
 ## 四、案例归档结构
 
-类型目录按已确认的实际架构归档。当前混合型目录采用以下结构：
+各类型目录统一采用以下结构：
 
 ```text
-01-混合型-Mixed-Charts/
+类型目录/
 ├── 00-标签说明.md
-├── README.md
+├── README.md（如有）
 ├── CASE-XXXX-案例名称/
 │   ├── README.md
 │   ├── 分析.md
@@ -67,9 +67,9 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 
 ## 五、当前案例
 
-- [CASE-0001｜兵马俑制作工艺信息图](05-流程图型-Process/案例/CASE-0001-兵马俑制作工艺信息图/README.md)
-- [CASE-0002｜Power Centers of the Fortune 500](07-地标型-Location/案例/CASE-0002-Fortune500都市圈营收分布/README.md)
-- [CASE-0003｜Our Process 曲线式反馈流程信息图](05-流程图型-Process/案例/CASE-0003-Our-Process-曲线流程信息图/README.md)
+- [CASE-0001｜兵马俑制作工艺信息图](05-流程图型-Process/CASE-0001-兵马俑制作工艺信息图/README.md)
+- [CASE-0002｜Power Centers of the Fortune 500](07-地标型-Location/CASE-0002-Fortune500都市圈营收分布/README.md)
+- [CASE-0003｜Our Process 曲线式反馈流程信息图](05-流程图型-Process/CASE-0003-Our-Process-曲线流程信息图/README.md)
 - [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)
 - [CASE-0005｜The Nobel Prize in Chemistry 2021](01-混合型-Mixed-Charts/CASE-0005-Nobel-Prize-in-Chemistry-2021/README.md)
 
