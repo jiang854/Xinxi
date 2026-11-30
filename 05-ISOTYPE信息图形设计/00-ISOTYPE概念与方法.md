@@ -111,3 +111,10 @@ ISOTYPE（International System of TYpographic Picture Education，国际图像�
 [CASE-0011｜案例分析](../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0011-DOG-RULES-2018-YEAR-OF-THE-DOG/分析.md)
 
 **不标记为ISOTYPE。** 十二生肖小图标主要识别动物类别，人物肖像用于人物识别，幸运数字圆徽章直接显示数字；图面没有证据表明某个固定图符代表固定数量单位并按数量重复排列。不能仅凭图标重复或符号系统风格统一就认定为ISOTYPE数量统计。
+
+
+## 新增边界案例｜CASE-0012 TINY ALLEYWAYS / KAWARA
+
+[CASE-0012｜案例分析](../02-信息图形类型案例/14-手稿型-Hand-drawn/CASE-0012-TINY-ALLEYWAYS-KAWARA手绘街巷与屋瓦观察/分析.md)
+
+**不标记为ISOTYPE。** 建筑、人物、植物和屋瓦图形用于场景再现、对象识别或形态解释；没有证据表明某个标准化图符代表固定数量单位并按数量重复排列。具象手绘插画和重复瓦片轮廓本身不构成ISOTYPE数量统计系统。
