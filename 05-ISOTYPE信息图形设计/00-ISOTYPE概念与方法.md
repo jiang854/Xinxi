@@ -99,3 +99,8 @@ ISOTYPE（International System of TYpographic Picture Education，国际图像�
 ## 新增边界案例｜CASE-0006 HÁBITAT PLÁSTICO
 
 - [CASE-0006｜HÁBITAT PLÁSTICO：海洋塑料污染信息图](../02-信息图形类型案例/08-图片式-Photo-graphic/CASE-0006-HABITAT-PLASTICO海洋塑料污染信息图/README.md)：**不适用 / 证据不足**。作品使用垃圾车、水瓶、鱼和海龟等说明性图标或对象图像，但没有足够证据证明这些图形构成标准化、可重复并以固定图符单位表达统计数量的系统。五个水瓶图标用于生活化等价说明，不足以证明整张作品采用ISOTYPE图像统计方法。原图与完整分析只保存在02模块的08图片式案例目录。
+
+
+## 新增边界案例｜CASE-0010 ZETDZ 青年人才定居问题信息图
+
+- [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](../02-信息图形类型案例/11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)：**不适用 / 证据不足**。作品出现人物图标、青年照片、地图标记和生活方式图标，但这些元素主要承担人物识别、位置提示或主题说明；当前没有证据表明它们构成标准化、可重复且以固定图符单位表达统计数量的ISOTYPE图像统计系统。不得仅凭统一风格的图标或重复人物符号就标记为ISOTYPE。
