@@ -19,3 +19,9 @@
 ## 跨类型交叉案例｜CASE-0008 Great Wall
 
 [CASE-0008｜Great Wall：长城主题地标信息图](../07-地标型-Location/CASE-0008-GREAT-WALL长城主题信息图/README.md) — 主归档位于07地标型目录；01混合型为辅助标签，因中央空间插画与外围文字、图标、引线和小型辅助图示共同构成多模块表达。本目录只保留交叉引用，不重复存储案例文件。
+
+## 跨类型交叉案例｜CASE-0009 HABITATIONAL ECOLOGY
+
+[CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](../../11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md)
+
+该作品由中央概念插画、场地/建筑平面、环形统计图、轴测示意、照片拼贴和密集文本共同构成，主表现类型判断为混合型。用户指定唯一物理档案位于11文字可视化目录；本目录只保留交叉引用，不复制案例文件。
