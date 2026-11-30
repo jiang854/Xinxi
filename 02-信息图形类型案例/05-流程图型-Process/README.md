@@ -6,6 +6,7 @@
 
 - [CASE-0001｜兵马俑制作工艺信息图](./CASE-0001-兵马俑制作工艺信息图/README.md)
 - [CASE-0003｜Our Process 曲线式反馈流程信息图](./CASE-0003-Our-Process-曲线流程信息图/README.md)
+- [CASE-0013｜Rijstproductie in zeven stappen：稻米生产七步流程信息图](./CASE-0013-RICE-PRODUCTION-SEVEN-STEPS稻米生产七步流程信息图/README.md)
 
 ## 跨类型交叉案例
 
