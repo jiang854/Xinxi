@@ -94,3 +94,8 @@ ISOTYPE（International System of TYpographic Picture Education，国际图像�
 ## 新增边界案例｜CASE-0005 The Nobel Prize in Chemistry 2021
 
 - [CASE-0005｜The Nobel Prize in Chemistry 2021](../02-信息图形类型案例/01-混合型-Mixed-Charts/CASE-0005-Nobel-Prize-in-Chemistry-2021/README.md)：**不适用 / 证据不足**。放射图中的圆点和气泡是获奖者数据标记，手部图形和分子结构图用于概念解释，人物肖像用于身份识别；没有证据表明作品采用了标准化、可重复且以固定图符单位表达数量的 ISOTYPE 图像统计系统。
+
+
+## 新增边界案例｜CASE-0006 HÁBITAT PLÁSTICO
+
+- [CASE-0006｜HÁBITAT PLÁSTICO：海洋塑料污染信息图](../02-信息图形类型案例/08-图片式-Photo-graphic/CASE-0006-HABITAT-PLASTICO海洋塑料污染信息图/README.md)：**不适用 / 证据不足**。作品使用垃圾车、水瓶、鱼和海龟等说明性图标或对象图像，但没有足够证据证明这些图形构成标准化、可重复并以固定图符单位表达统计数量的系统。五个水瓶图标用于生活化等价说明，不足以证明整张作品采用ISOTYPE图像统计方法。原图与完整分析只保存在02模块的08图片式案例目录。

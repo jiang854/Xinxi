@@ -6,3 +6,8 @@
 
 - [CASE-0004｜MAP OF WOODNOTES：鸟鸣森林信息图](./CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md)
 - [CASE-0005｜The Nobel Prize in Chemistry 2021](./CASE-0005-Nobel-Prize-in-Chemistry-2021/README.md)
+
+
+## 跨类型交叉案例
+
+- [CASE-0006｜HÁBITAT PLÁSTICO：海洋塑料污染信息图](../08-图片式-Photo-graphic/CASE-0006-HABITAT-PLASTICO海洋塑料污染信息图/README.md) — 辅助表现类型为混合型；主归档仍位于08图片式目录，本目录不重复保存。
