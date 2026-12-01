@@ -84,6 +84,8 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 
 - [CASE-0017｜建筑摄影拼贴与流体文字编排信息图](08-图片式-Photo-graphic/CASE-0017-ARCHITECTURAL-TYPOGRAPHY-FLUID-COLLAGE建筑摄影拼贴与流体文字编排信息图/README.md)
 
+- [CASE-0018｜海洋微塑料与蝠鲼启发式海洋清洁信息图](02-文本可视化-Informational-List/CASE-0018-MICROPLASTICS-VISION-TIMES-NATURE海洋微塑料与蝠鲼启发式海洋清洁信息图/README.md)
+
 ## 六、持续维护
 
 1. 新案例先核验来源与权限，再分配唯一 CASE 编号。
