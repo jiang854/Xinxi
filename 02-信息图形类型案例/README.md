@@ -99,3 +99,8 @@ ISOTYPE 仍作为基础图形设计方法独立研究，见[05-ISOTYPE信息图�
 ## 新增案例｜CASE-0007 肥胖大厦建成计划
 
 [CASE-0007｜肥胖大厦建成计划](12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 主归档为12解剖型；01混合型作为辅助标签，另含流程图型、手稿型、文本可视化与地理型等局部表现。
+
+
+## 新增案例｜CASE-0019
+
+[急剧碳减排与全球经济阵痛信息图](02-文本可视化-Informational-List/CASE-0019-CARBON-DIET-GLOBAL-ECONOMY-WEEKLY-BIZ急剧碳减排与全球经济阵痛信息图/README.md) — 主归档：02 文本可视化；辅助表现：08 图片式、10 局部折线图。
