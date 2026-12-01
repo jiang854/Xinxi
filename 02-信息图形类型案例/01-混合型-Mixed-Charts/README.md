@@ -33,3 +33,8 @@
 [CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](../../11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)
 
 该作品同时使用地图、统计图表、人物画像、利益相关者示意、文字和城市摄影，具有混合型辅助表现特征；按用户最终确认，唯一物理归档位于11文字可视化目录，本目录不复制案例文件。
+
+
+## 跨类型交叉案例｜CASE-0017
+
+[CASE-0017｜建筑摄影拼贴与流体文字编排信息图](../08-图片式-Photo-graphic/CASE-0017-ARCHITECTURAL-TYPOGRAPHY-FLUID-COLLAGE建筑摄影拼贴与流体文字编排信息图/README.md) — 作品含摄影、几何背景和文字编排，但主视觉主体为建筑摄影拼贴；本目录仅作混合视觉语言交叉参考，不复制案例文件。
