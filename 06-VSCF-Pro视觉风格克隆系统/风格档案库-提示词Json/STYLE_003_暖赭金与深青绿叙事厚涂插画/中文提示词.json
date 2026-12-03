@@ -1,0 +1,47 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_003_DeepTeal_Ochre_Painterly_Narrative",
+  "task_type": "style_transfer",
+  "language": "zh-CN",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "深青绿/蓝绿色/橄榄绿环境基调",
+      "暖赭金/琥珀/金黄色受光面",
+      "明确方向性的暖光与深色阴影",
+      "高机位斜俯视与密集层叠空间",
+      "几何化数字厚涂、宽幅不规则笔触",
+      "哑光质感、局部精细与整体概括"
+    ]
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "painterly_narrative_illustration"
+  },
+  "adaptation_instruction": "只替换主题内容。根据新主题重新设计主体、道具、材质、动作和场景；保持斜俯视层叠空间、冷暖色关系、方向性暖光和数字厚涂笔触。原图的头巾、服装、搅拌动作、碗盘和食物不得自动迁移。",
+  "negative_prompt": [
+    "不要转为摄影写实或光滑3D渲染。",
+    "不要丢失深青绿/橄榄绿与暖赭金/琥珀色的冷暖关系。",
+    "避免均匀平光和没有方向性的照明。",
+    "避免过度干净、稀疏、缺少环境层次的构图。",
+    "避免无笔触的平滑渐变和塑料质感。",
+    "避免所有区域同等清晰、同等精细。",
+    "不要机械复制原图头巾、人物服装、搅拌动作、碗盘和食物。",
+    "不要让背景细节压过新主题的主体和关键动作。",
+    "避免把新主题强行变成厨房或食物制作场景。"
+  ],
+  "output_requirements": [
+    "主题识别准确",
+    "风格DNA不变",
+    "主体与背景主次清晰",
+    "避免摄影写实和光滑3D"
+  ]
+}

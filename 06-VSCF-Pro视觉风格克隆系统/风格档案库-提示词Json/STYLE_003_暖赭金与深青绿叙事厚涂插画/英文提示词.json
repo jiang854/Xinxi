@@ -1,0 +1,44 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_003_DeepTeal_Ochre_Painterly_Narrative",
+  "task_type": "style_transfer",
+  "language": "en",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "Deep teal, blue-green and olive environment palette",
+      "Warm ochre, amber and golden illuminated surfaces",
+      "Directional warm light with deep cool shadows",
+      "High-angle oblique viewpoint and densely layered space",
+      "Geometric digital impasto with broad irregular brushstrokes",
+      "Matte painterly finish with selective detail and simplified surroundings"
+    ]
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "painterly_narrative_illustration"
+  },
+  "adaptation_instruction": "Replace the subject matter only. Redesign the subject, props, materials, action and setting for the new theme while preserving the oblique high-angle composition, layered depth, warm-cool color relationship, directional warm light and painterly digital impasto. Do not carry over the original headscarf, clothing, stirring action, bowls, food or kitchen arrangement.",
+  "negative_prompt": [
+    "No photorealism or glossy 3D rendering",
+    "Do not lose the deep teal/olive and warm ochre/amber palette",
+    "Avoid flat, directionless lighting",
+    "Avoid smooth gradients and plastic surfaces",
+    "Do not copy the original headscarf, clothing, stirring action, bowls or food",
+    "Do not let background details overpower the new subject"
+  ],
+  "output_requirements": [
+    "Accurate theme recognition",
+    "Unchanged style DNA",
+    "Clear subject hierarchy",
+    "Painterly non-photorealistic finish"
+  ]
+}

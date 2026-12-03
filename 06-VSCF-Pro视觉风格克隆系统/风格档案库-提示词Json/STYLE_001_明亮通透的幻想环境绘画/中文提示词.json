@@ -1,0 +1,47 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_001_Luminous_Painterly_Fantasy",
+  "task_type": "style_transfer",
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "{{OUTPUT_TYPE}}"
+  },
+  "adaptation_instruction": "只替换主题变量和应用变量。新主体、场景、动作、道具、材质与构图须根据新主题重新设计；STYLE DNA作为恒定项保持不变。",
+  "negative_prompt": [
+    "不得自动复制原图中的浮岛、瀑布、飞鸟、石柱、峡谷、花卉或具体建筑",
+    "不得机械复制原图构图和主体位置",
+    "避免转为摄影写实、扁平矢量或机械化3D",
+    "避免均匀平光、无空气透视或所有区域同等清晰",
+    "避免过度饱和霓虹色和塑料质感",
+    "避免背景细节压过新主题主体"
+  ],
+  "output_requirements": [
+    "主题识别准确",
+    "STYLE DNA保持稳定",
+    "主题主体与背景层级清晰",
+    "不得复制参考图的具体内容",
+    "不得改变风格恒定项"
+  ],
+  "language": "zh-CN",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "清透蓝、青蓝、蓝灰、绿色与暖白构成稳定主色关系，局部可有蓝紫和柔和暖黄",
+      "柔和自然光，亮部清透、阴影偏冷，具有空气感",
+      "前中后景层叠，主体突出，背景提供空间纵深",
+      "绘画化数字厚涂，可见笔触、柔和融合、局部精细与整体概括结合",
+      "主体清晰，中景适度柔化，远景受空气透视影响",
+      "细节集中在主体和关键区域，非重点区域保留呼吸感",
+      "自然材质通过统一绘画笔触和光照表现",
+      "视觉锚点为蓝绿色彩关系、柔和光线、层叠空间、选择性细节"
+    ]
+  }
+}

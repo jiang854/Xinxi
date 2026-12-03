@@ -1,0 +1,49 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_004_Minimalist_Textured_Paper_Cut_Collage",
+  "task_type": "style_transfer",
+  "language": "zh-CN",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "高饱和钴蓝或蓝色纸纹背景",
+      "橙色、绿色、奶油白和粉色的纯色色块",
+      "有机几何剪纸轮廓与扁平拼贴结构",
+      "背景和主体色块均有细密手工纸张颗粒",
+      "哑光表面、弱立体、无明显粗黑描边",
+      "单一视觉主体和大面积负空间"
+    ]
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "minimalist_textured_paper_cut_collage"
+  },
+  "adaptation_instruction": "只替换主题内容。将新主体重新拆解为少量有机几何纸片，使用扁平色块拼接和叠压关系表达；保留纸张颗粒、哑光质感、清晰色彩分区和大面积留白。允许按主题增加少量辅助色，但不能转成摄影、3D或光滑矢量。不得复制原图人物、橙色花朵、黑色圆头、绿色弧线或原始姿势。",
+  "negative_prompt": [
+    "不要复制原图人物、花朵、姿态、黑色圆头或绿色弧线。",
+    "不要转为普通光滑矢量图标。",
+    "避免摄影写实、3D建模和真实透视空间。",
+    "避免光滑渐变、玻璃、塑料和金属高光。",
+    "避免明显粗黑描边。",
+    "避免戏剧性投影和复杂体积光。",
+    "避免复杂背景和过多装饰元素。",
+    "避免纸张纹理只出现在背景而主体色块完全光滑。",
+    "避免纹理过重导致形状边缘和主题识别度下降。",
+    "不要失去高纯度色块、极简主体和大面积负空间。"
+  ],
+  "output_requirements": [
+    "主题识别准确",
+    "纸片拼贴结构清晰",
+    "全画面纸张肌理",
+    "纯色色块与大留白",
+    "避免写实和3D"
+  ]
+}

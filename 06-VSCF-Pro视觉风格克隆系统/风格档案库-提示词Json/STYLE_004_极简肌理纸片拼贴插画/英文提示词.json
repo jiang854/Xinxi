@@ -1,0 +1,47 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_004_Minimalist_Textured_Paper_Cut_Collage",
+  "task_type": "style_transfer",
+  "language": "en",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "Highly saturated cobalt or vivid blue paper-grain background",
+      "Bold flat areas of coral orange, green, cream and pink",
+      "Organic geometric cut-paper silhouettes and flat collage construction",
+      "Fine handmade paper grain across both background and colored shapes",
+      "Matte, mostly flat surfaces with no heavy black outlines",
+      "One clear focal subject surrounded by generous negative space"
+    ]
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "minimalist_textured_paper_cut_collage"
+  },
+  "adaptation_instruction": "Replace only the subject matter. Reconstruct the new subject from a small number of organic geometric paper shapes, using flat color blocks and overlapping cut-paper forms. Preserve visible paper grain, matte surfaces, clear color separation and generous negative space. A few theme-specific accent colors may be added, but do not turn the image into photography, 3D rendering or smooth vector art. Do not reproduce the original person, orange flower, black circular head, green curved stem or original pose.",
+  "negative_prompt": [
+    "No photorealism or 3D rendering",
+    "No smooth vector gradients",
+    "No glossy plastic, glass or metallic surfaces",
+    "No heavy black outlines",
+    "No dramatic cast shadows or volumetric lighting",
+    "No cluttered background or excessive decorative details",
+    "Do not omit paper grain from the main colored shapes",
+    "Do not reproduce the original person, flower, pose, black circular head or green curved stem"
+  ],
+  "output_requirements": [
+    "Accurate theme recognition",
+    "Clear cut-paper construction",
+    "Paper grain across the image",
+    "Bold flat colors and negative space",
+    "No realism or 3D"
+  ]
+}

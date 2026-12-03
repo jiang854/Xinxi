@@ -1,0 +1,48 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_002_Conceptual_Red_Editorial",
+  "task_type": "style_transfer",
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "{{OUTPUT_TYPE}}"
+  },
+  "adaptation_instruction": "只替换主题变量和应用变量。新主体、场景、动作、道具、材质与构图须根据新主题重新设计；STYLE DNA作为恒定项保持不变。",
+  "negative_prompt": [
+    "不得默认复制原图眼形道具、人物、品牌名称、电影节信息或具体文字",
+    "不得机械复制原图布局",
+    "不得失去红色主导、强方向性投影和现代主义编辑式设计特征",
+    "避免柔和低对比配色、均匀平光和无方向阴影",
+    "避免把概念摄影变成普通产品棚拍或写实场景记录",
+    "避免装饰元素抢占标题和主体的信息层级"
+  ],
+  "output_requirements": [
+    "主题识别准确",
+    "STYLE DNA保持稳定",
+    "主题主体与背景层级清晰",
+    "不得复制参考图的具体内容",
+    "不得改变风格恒定项"
+  ],
+  "language": "zh-CN",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "红色主导，暖白和黑色形成强对比，深青绿作为受控强调色",
+      "高机位直射光，明确受光面与方向性长阴影",
+      "俯视或高机位摄影与平面图形设计结合",
+      "非对称、错位、重复、尺度变化和清晰信息层级",
+      "主体与概念道具形成尺度反差",
+      "主体轮廓和阴影边界清晰，背景简洁",
+      "真实摄影材质、哑光表面和适度印刷颗粒",
+      "粗黑几何无衬线字体，文字参与构图而非简单叠加",
+      "视觉锚点为红色背景、粗黑字体、强投影和重复视觉符号"
+    ]
+  }
+}

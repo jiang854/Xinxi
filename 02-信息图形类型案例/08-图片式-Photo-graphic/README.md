@@ -14,13 +14,13 @@
 
 ## 跨类型交叉案例｜CASE-0018 海洋微塑料与蝠鲼启发式海洋清洁信息图
 
-[CASE-0018｜案例分析](../../02-文本可视化-Informational-List/CASE-0018-MICROPLASTICS-VISION-TIMES-NATURE海洋微塑料与蝠鲼启发式海洋清洁信息图/分析.md)
+[CASE-0018｜案例分析](../02-文本可视化-Informational-List/CASE-0018-MICROPLASTICS-VISION-TIMES-NATURE海洋微塑料与蝠鲼启发式海洋清洁信息图/分析.md)
 
 该作品使用大面积塑料垃圾摄影拼贴，但主要知识通过多栏正文和分级标题传递；主归档位于02文本可视化，本目录仅作摄影拼贴辅助表现交叉引用。
 
 ## 跨类型交叉案例｜CASE-0019 急剧碳减排与全球经济阵痛信息图
 
-[CASE-0019｜案例分析](../../02-文本可视化-Informational-List/CASE-0019-CARBON-DIET-GLOBAL-ECONOMY-WEEKLY-BIZ急剧碳减排与全球经济阵痛信息图/分析.md)
+[CASE-0019｜案例分析](../02-文本可视化-Informational-List/CASE-0019-CARBON-DIET-GLOBAL-ECONOMY-WEEKLY-BIZ急剧碳减排与全球经济阵痛信息图/分析.md)
 
 作品使用美元钞票、工业烟囱和城市摄影构成象征性视觉叙事，但主要信息由财经专题多栏正文承载；主归档位于02文本可视化，本目录仅保留摄影辅助表现交叉引用。
 
@@ -35,6 +35,6 @@
 
 ## 跨类型交叉案例｜CASE-0010 ZETDZ
 
-[CASE-0010｜案例分析](../../11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/分析.md)
+[CASE-0010｜案例分析](../11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/分析.md)
 
 作品局部使用青年人物与城市环境摄影，但照片并非整张作品唯一主视觉任务；按用户确认，主归档位于11文字可视化目录。本目录仅保留摄影辅助表现交叉引用。

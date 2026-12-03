@@ -1,0 +1,47 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_001_Luminous_Painterly_Fantasy",
+  "task_type": "style_transfer",
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "{{OUTPUT_TYPE}}"
+  },
+  "adaptation_instruction": "Change only theme and application variables. Redesign the subject, scene, action, props, materials, and composition for the new topic while keeping the STYLE DNA invariant.",
+  "negative_prompt": [
+    "Do not automatically reuse the original floating islands, waterfalls, birds, stone columns, canyon, flowers, or specific architecture",
+    "Do not mechanically copy the original composition or subject placement",
+    "Avoid photorealism, flat vector graphics, or mechanical 3D rendering",
+    "Avoid uniform flat lighting, missing atmospheric perspective, or equal sharpness everywhere",
+    "Avoid oversaturated neon colors and plastic-looking materials",
+    "Do not let background detail overpower the new subject"
+  ],
+  "output_requirements": [
+    "Accurate recognition of the new theme",
+    "Stable STYLE DNA",
+    "Clear hierarchy between subject and background",
+    "No copying of specific reference content",
+    "No change to style invariants"
+  ],
+  "language": "en",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "Clear blue, cyan-blue, blue-gray, green, and warm white as the stable palette; limited blue-violet and soft warm-yellow accents",
+      "Soft natural daylight, luminous highlights, cool shadows, and atmospheric depth",
+      "Layered foreground, middle ground, and background with a clear focal subject",
+      "Painterly digital impasto with visible brushwork, soft blending, and selective fine detail",
+      "Clear focal subject, softened middle distance, and atmospheric background edges",
+      "Details concentrated around the subject and key areas; secondary regions remain breathable",
+      "Natural materials rendered through consistent painterly brushwork and lighting",
+      "Core anchors: blue-green color relationships, soft light, layered depth, and selective detail"
+    ]
+  }
+}

@@ -10,4 +10,4 @@
 
 ## 跨类型交叉案例
 
-- [CASE-0007｜肥胖大厦建成计划](../01-混合型-Mixed-Charts/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 右侧消化/代谢注释形成过程性叙事；主归档仍位于01混合型目录，本目录不重复保存。
+- [CASE-0007｜肥胖大厦建成计划](../12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) — 右侧消化/代谢注释形成过程性叙事；主归档仍位于01混合型目录，本目录不重复保存。

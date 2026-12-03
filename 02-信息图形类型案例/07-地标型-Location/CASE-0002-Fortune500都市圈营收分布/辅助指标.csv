@@ -1,4 +1,4 @@
-﻿record_id,subject_id,metric,value,unit
+record_id,subject_id,metric,value,unit
 A01,new_york,fortune500_hq_count,65,companies
 A02,new_york,share_of_fortune500_revenue,12.5,percent
 A03,mckesson,fortune500_rank,8,rank

@@ -1,0 +1,48 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_002_Conceptual_Red_Editorial",
+  "task_type": "style_transfer",
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "output_type": "{{OUTPUT_TYPE}}"
+  },
+  "adaptation_instruction": "Change only theme and application variables. Redesign the surreal subject, props, action, scene, materials, and composition for the new topic while keeping the STYLE DNA invariant.",
+  "negative_prompt": [
+    "Do not reuse the original eye-shaped prop, person, brand name, film-festival information, or exact wording",
+    "Do not mechanically copy the original layout",
+    "Do not lose the red-dominant palette, directional shadows, or modernist editorial design identity",
+    "Avoid soft low-contrast palettes, flat lighting, and directionless shadows",
+    "Avoid turning conceptual photography into ordinary product photography",
+    "Do not let decoration overpower the title or subject hierarchy"
+  ],
+  "output_requirements": [
+    "Accurate recognition of the new theme",
+    "Stable STYLE DNA",
+    "Clear hierarchy between subject, title, and supporting information",
+    "No copying of specific reference content",
+    "No change to style invariants"
+  ],
+  "language": "en",
+  "style_lock": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "immutable_style_dna": [
+      "High-purity red as the dominant field, strong warm-white and black contrast, and restrained deep-teal accents",
+      "High-angle or top-down direct lighting with clear directional long shadows",
+      "Conceptual photography combined with graphic design",
+      "Asymmetric modernist layout, displacement, repetition, scale contrast, and clear hierarchy",
+      "Scale tension between the subject and conceptual props",
+      "Sharp subject contours and shadow boundaries against a simple background",
+      "Photographic material realism, matte surfaces, and restrained print grain",
+      "Heavy geometric sans-serif typography integrated into the composition",
+      "Core anchors: red background, bold black typography, strong shadows, and repeated visual symbols"
+    ]
+  }
+}

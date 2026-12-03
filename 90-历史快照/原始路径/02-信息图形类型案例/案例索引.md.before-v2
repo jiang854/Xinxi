@@ -1,0 +1,59 @@
+# 案例索引
+
+本索引是02模块所有逐案材料的唯一入口。每个案例只在一个主表现类型目录中保存；辅助类型与数据逻辑以标签交叉记录。
+
+## 一、逐案索引
+
+| 案例编号 | 案例名称 | 主表现类型 | 辅助表现 / 数据逻辑 | 历史编号 | 材料状态 |
+|---|---|---|---|---|---|
+| CASE-0001 | [兵马俑制作工艺信息图](05-流程图型-Process/CASE-0001-兵马俑制作工艺信息图/README.md) | 05 流程图型 Process | 04 示意图型、01 混合型；广义编年逻辑，更精确关系为工序依赖 | C001 | 已有分析、来源记录与数据字典；原图尚未归档 |
+| CASE-0002 | [Power Centers of the Fortune 500](07-地标型-Location/CASE-0002-Fortune500都市圈营收分布/README.md) | 07 地标型 Location | 地理数据逻辑；辅助 Mixed Charts | 来源仓库 CASE-0001 | 已有分析、原图来源、基础数据集、辅助指标与数据字典；使用版权方远程图片链接 |
+| CASE-0003 | [Our Process 曲线式反馈流程信息图](05-流程图型-Process/CASE-0003-Our-Process-曲线流程信息图/README.md) | 05 流程图型 Process | 编年/阶段顺序逻辑；不标 ISOTYPE | 来源仓库 CASE-0002 | 已有分析、PNG 原图、数据表与来源记录；作者和公开再发布许可待核实 |
+| CASE-0004 | [MAP OF WOODNOTES：鸟鸣森林信息图](01-混合型-Mixed-Charts/CASE-0004-MAP-OF-WOODNOTES鸟鸣森林信息图/README.md) | 01 混合型 Mixed-Charts | 14 手稿型风格；编目型数据逻辑；自然形态映射（暂定）；不标 ISOTYPE | — | 已有分析、数据字典、来源记录和 JPEG 归档预览；原作者、原始数据及再发布授权待核实 |
+| CASE-0005 | [The Nobel Prize in Chemistry 2021｜1901—2021统计信息图](01-混合型-Mixed-Charts/CASE-0005-Nobel-Prize-in-Chemistry-2021/README.md) | 01 混合型 Mixed-Charts | 编目型为主、编年范围为辅；放射式气泡散点图＋国家柱状图＋科学图解；不标 ISOTYPE | — | 已有分析、数据字典与来源记录；原图未复制至公开仓库（Behance 标注 All Rights Reserved，待明确许可）；原始数据与统计口径待核实 |
+| CASE-0006 | [HÁBITAT PLÁSTICO：海洋塑料污染信息图](08-图片式-Photo-graphic/CASE-0006-HABITAT-PLASTICO海洋塑料污染信息图/README.md) | 08 图片式 Photo-graphic | 01 混合型；05 流程图型（局部）；07 地标型（定位）；02 文本可视化（局部）；编目型为主，地理与流程关系为辅；不标 ISOTYPE | — | 已有分析、数据字典和来源/版权记录；用户已确认公开再发布权；原图二进制待完成上传；数据分母、样本量和原始来源待核实 |
+| CASE-0007 | [肥胖大厦建成计划](12-解剖型-Anatomical/CASE-0007-FAT-BUILDING-COMPLETION-PLAN肥胖大厦建成计划/README.md) | 12 解剖型 Anatomical | 01 混合型 Mixed-Charts；05 流程图型；14 手稿型；02 文本可视化（局部）；07 地标型（局部）；人体剖面隐喻与消化/代谢过程叙事，兼有编目与人口/地理分组；不标 ISOTYPE | — | 已有 README、A—E 分析、来源记录和数据字典；用户已确认公开再发布授权；原始 PNG 待 GitHub 二进制写入；作者、原始数据、统计口径与医学依据待核实 |
+| CASE-0008 | [Great Wall：长城主题地标信息图](07-地标型-Location/CASE-0008-GREAT-WALL长城主题信息图/README.md) | 07 地标型 Location | 01 混合型；16 三维型；14 手稿型风格；地理/空间关系为主；不标 ISOTYPE | — | 已有 README、A—E 分析、来源记录和数据字典；用户已确认公开再发布权限；原始 PNG 已核验，GitHub 二进制待补传；作者、真实地理依据和外围文字待核实 |
+| CASE-0009 | [HABITATIONAL ECOLOGY：居住生态信息图](11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md) | 01 混合型 Mixed-Charts | 11 文字可视化（用户指定归档目录）；07 地标/空间；10 环形图表（局部）；16 轴测示意（局部）；问题—理念—策略—目标结构；不标 ISOTYPE | — | 已有 README、A—E分析、来源记录和数据字典；用户确认原图已授权；原始PNG已核验，GitHub二进制待补传；作者、年份、数据口径和原始来源待核实 |
+| CASE-0010 | [ZETDZ：漳州开发区青年人才定居问题信息图](11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md) | 11 文字可视化 Visualized-Text（用户确认） | 01 混合型；07 地理/空间；10 局部统计图；08 局部摄影；04 局部示意；区域—青年画像—就业调查—利益相关者 | — | 已有README、A—E分析、来源记录和数据字典；原图PNG本地核验完成，GitHub二进制待上传；作者、年份、来源及调查口径待核实 |
+| CASE-0011 | [Dog rules：2018狗年生肖主题信息图](01-混合型-Mixed-Charts/CASE-0011-DOG-RULES-2018-YEAR-OF-THE-DOG/README.md) | 01 混合型 Mixed-Charts | 14 手稿型（版画式插画风格）；03 时间轴型（顶部历史序列）；06 比较型（生肖关系/运势矩阵）；10 局部图表；11 文字可视化（局部）；历史时间序列＋文化分类＋关系网络＋多维比较 | — | 已有 README、A—E 分析、原图来源记录和数据字典；原图已本地核验；公开再发布许可待确认，GitHub 二进制暂不上传；原作者、原始链接与统计口径待核实 |
+| CASE-0012 | [TINY ALLEYWAYS / KAWARA：手绘街巷与屋瓦观察](14-手稿型-Hand-drawn/CASE-0012-TINY-ALLEYWAYS-KAWARA手绘街巷与屋瓦观察/README.md) | 14 手稿型 Hand-drawn | 04 示意图型（屋瓦截面/屋顶构造局部）；描述性观察＋局部对象属性说明；编目型倾向（弱）；不标 ISOTYPE | — | 已有 README、A—E分析、原图来源记录和数据字典；原图已上传 GitHub（JPEG，735×965 px，145,031 bytes）；作者、年份、原始来源与授权凭证待核实 |
+| CASE-0013 | [Rijstproductie in zeven stappen：稻米生产七步流程信息图](05-流程图型-Process/CASE-0013-RICE-PRODUCTION-SEVEN-STEPS稻米生产七步流程信息图/README.md) | 05 流程图型 Process | 14 手稿型（手绘风格）；04 示意图型（加工设备/米粒剖面局部）；工序顺序逻辑；无统计图表；不标 ISOTYPE | — | 已有 README、A—E分析、原图来源记录和数据字典；原图本地核验（PNG，750×920 px，563,471 bytes）；公开再发布授权待确认，原图暂未上传 GitHub；作者、年份与首发来源待核实 |
+| CASE-0014 | [Life in a shoebox：香港劏房空间可视化信息图](16-三维型-3D/CASE-0014-LIFE-IN-A-SHOEBOX香港劏房空间信息图/README.md) | 16 三维型 3D | 04 示意图型（建筑构件/设施局部）；06 比较型（三种住房与面积参照）；空间构成＋类别对照；无独立统计图表；不标 ISOTYPE | — | 已有 README、A—E分析、原图来源记录和数据字典；仓库已存在 `原图-用户上传14.jpg` 并嵌入分析；对话原始 PNG 本地核验（564×956 px，647,682 bytes），与仓库 JPG 不声明字节级一致；面积口径、现场依据、统计代表性与授权范围待核实 |
+| CASE-0015 | [CCS Concrete：三维工业碳捕集与混凝土制造信息图](16-三维型-3D/CASE-0015-CCS-CONCRETE-INDUSTRIAL-SYSTEM三维工业碳捕集与混凝土制造信息图/README.md) | 16 三维型 3D | 01 混合型；05 流程图型；10 单一图表型（局部）；工业系统关系＋技术过程路径＋材料性能对照；不标 ISOTYPE | — | 已有 README、A—E分析、原图来源记录和数据字典；原图 PNG 本地核验（735×1047 px，1,521,351 bytes，SHA-256已记录）；公开再发布授权待确认，原图暂未上传 GitHub；作者、年份、原始来源、工艺关系和图表口径待核实 |
+| CASE-0016 | [FUCHSIA：倒挂金钟植物形态与解剖信息图](12-解剖型-Anatomical/CASE-0016-FUCHSIA-BOTANICAL-ANATOMY倒挂金钟植物形态与解剖信息图/README.md) | 12 解剖型 Anatomical | 01 混合型；02 文本可视化（局部）；14 手稿型风格；整体形态—花部结构—纵切面—生殖器官—果实/种子；不标 ISOTYPE | — | 已有 README、A—E分析、原图来源记录和数据字典；原始 WebP 本地核验（720×1069 px，101,484 bytes，SHA-256已记录）；GitHub 原图二进制待写入与一致性核验；作者、出版年份、原始图谱出处及许可范围待核实 |
+
+| CASE-0017 | [建筑摄影拼贴与流体文字编排信息图] (08-图片式-Photo-graphic/CASE-0017-ARCHITECTURAL-TYPOGRAPHY-FLUID-COLLAGE建筑摄影拼贴与流体文字编排信息图/README.md) | 08 图片式 Photo-graphic | 建筑摄影拼贴；实验性字体排版；砖红色流体几何背景；非对称编辑式图文编排；不标 ISOTYPE | — | 已有 README、A—E 分析、原图来源记录和数据字典；原始 WebP 已核验（1200×1500 px，150,230 bytes，SHA-256已记录）；用户已确认公开再发布授权；原图二进制待写入 GitHub 并复核后嵌入 |
+
+| CASE-0018 | [海洋微塑料与蝠鲼启发式海洋清洁信息图](02-文本可视化-Informational-List/CASE-0018-MICROPLASTICS-VISION-TIMES-NATURE海洋微塑料与蝠鲼启发式海洋清洁信息图/README.md) | 02 文本可视化 Informational-List（按用户指定） | 08 图片式（塑料垃圾摄影拼贴）；报刊式科普叙事；多栏正文与分级标题；自然启发—技术方案叙事；不标 ISOTYPE | — | 已有 README、A—E 分析、原图来源记录和数据字典；原始 WebP 本地核验（736×1318 px，190,472 bytes，SHA-256已记录）；公开再发布授权待用户确认，原图二进制暂不上传；原始文章链接、数字来源与项目状态待核实 |
+
+| CASE-0019 | [急剧碳减排与全球经济阵痛信息图](02-文本可视化-Informational-List/CASE-0019-CARBON-DIET-GLOBAL-ECONOMY-WEEKLY-BIZ急剧碳减排与全球经济阵痛信息图/README.md) | 02 文本可视化 Informational-List（按用户指定） | 08 图片式（美元/工业/城市摄影）；10 单一图表型（局部折线图）；财经杂志专题叙事；流体负空间与多栏韩文正文；不标 ISOTYPE | — | 已有 README、A—E 分析、原图来源记录和数据字典；原始 WebP 本地核验（474×685 px，54,738 bytes，SHA-256已记录）；公开再发布授权待用户确认，原图二进制暂不上传；刊期、正文细节、图表指标与数据来源待核实 |
+
+## 二、17 类目录索引
+
+1. [01 混合型 Mixed-Charts](01-混合型-Mixed-Charts/00-标签说明.md)
+2. [02 文本可视化 Informational-List](02-文本可视化-Informational-List/00-标签说明.md)
+3. [03 时间轴型 Timeline](03-时间轴型-Timeline/00-标签说明.md)
+4. [04 示意图型 How-to](04-示意图型-How-to/00-标签说明.md)
+5. [05 流程图型 Process](05-流程图型-Process/00-标签说明.md)
+6. [06 比较型 Comparison](06-比较型-Comparison/00-标签说明.md)
+7. [07 地标型 Location](07-地标型-Location/00-标签说明.md)
+8. [08 图片式 Photo-graphic](08-图片式-Photo-graphic/00-标签说明.md)
+9. [09 层级表现型 Hierarchical](09-层级表现型-Hierarchical/00-标签说明.md)
+10. [10 单一图表型 Single-Chart](10-单一图表型-Single-Chart/00-标签说明.md)
+11. [11 文字可视化 Visualized-Text](11-文字可视化-Visualized-Text/00-标签说明.md)
+12. [12 解剖型 Anatomical](12-解剖型-Anatomical/00-标签说明.md)
+13. [13 视觉简历 Visual-Resume](13-视觉简历-Visual-Resume/00-标签说明.md)
+14. [14 手稿型 Hand-drawn](14-手稿型-Hand-drawn/00-标签说明.md)
+15. [15 编年编目复合型 Hybrid](15-编年编目复合型-Hybrid/00-标签说明.md)
+16. [16 三维型 3D](16-三维型-3D/00-标签说明.md)
+17. [17 词云信息图 Word-Cloud](17-词云信息图-Word-Cloud/00-标签说明.md)
+
+## 三、归档与编号规则
+
+1. CASE 编号在全库唯一、连续分配，不因主表现类型变化而重编号。
+2. 每个案例以主要视觉表现和读者任务确定唯一主归属。
+3. 辅助表现、数据逻辑（编年、层级、编目、字母索引、地理等）与基础设计方法写入案例 README 和本索引。
+4. 原图、裁切图、标注图、数据集和数据字典归入对应 CASE 文件夹；原图不得覆盖，来源和授权状态需单独记录。
+5. 缺失图片、原始数据、来源或授权时如实标记，不以推测填补。
+6. CASE-0001 的历史编号 C001、CASE-0002 与 CASE-0003 的来源仓库编号均保留在历史编号列，避免编号冲突导致追溯中断。

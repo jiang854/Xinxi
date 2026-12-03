@@ -1,0 +1,252 @@
+{
+  "schema_version": "VSCF-Pro-1.1",
+  "profile_id": "STYLE_004_Minimalist_Textured_Paper_Cut_Collage",
+  "status": "tested",
+  "source_reference": {
+    "reference_count": 1,
+    "reference_description": "单张竖版极简拼贴插画：高饱和蓝色纸纹背景，中央为无五官抽象人物与大型橙色花朵，绿色弧线延伸至画面上方，主体由奶油白、灰色、粉色、黑色和橙色纸片形状拼接而成。",
+    "source_asset_name": "image(3).png",
+    "source_dimensions": "736x1046",
+    "source_aspect_ratio": "736:1046",
+    "analysis_date": "2026-11-29",
+    "evidence_notes": [
+      "可观察到大面积高饱和钴蓝背景，覆盖连续细密的纸张颗粒与纤维肌理。",
+      "主体由橙色有机花瓣、奶油白身体、灰色上衣、粉色局部和黑色圆形头部构成。",
+      "造型以扁平色块、几何化人物和有机不规则形状拼接，几乎不依赖写实透视。",
+      "色块边缘略带手工剪裁的不规则感，颜色分区清楚，没有明显粗黑描边。",
+      "画面具有大量负空间，主体集中在中央偏左区域，视觉层级简洁。",
+      "纸张纹理在背景和主体色块中均可见，整体为哑光、平面、手工纸艺质感。"
+    ],
+    "confidence": {
+      "color_logic": "high",
+      "shape_language": "high",
+      "paper_texture": "high",
+      "composition_logic": "high",
+      "exact_color_values": "approximate_visual_estimates",
+      "cross_theme_stability": "initially_tested"
+    }
+  },
+  "style_profile": {
+    "style_name": "极简肌理纸片拼贴插画",
+    "style_name_en": "Minimalist Textured Paper-Cut Collage Illustration",
+    "style_definition": "以高纯度蓝色纸纹背景、鲜明平面色块、有机几何剪纸形状、极简人物或物体轮廓、细密手工纸张颗粒和充足负空间构成的扁平纸片拼贴插画风格。",
+    "style_identity": {
+      "art_category": "极简纸艺拼贴插画、剪纸式编辑插画",
+      "medium": "彩色纸片拼贴的数字化模拟",
+      "rendering": "flat handmade paper-cut collage，非写实、弱立体",
+      "visual_character": "明快、稚拙、简洁、活泼、具有手工触感",
+      "emotional_identity": "活泼、天真、温暖、艺术化、极简、梦幻"
+    },
+    "style_invariants": {
+      "01_style_identity": {
+        "rule": "保持极简手工纸片拼贴身份，以平面纸片和色块组织主体，不转为普通矢量图标或写实插画。",
+        "preserve": true
+      },
+      "02_color_system": {
+        "dominant_palette": [
+          "钴蓝",
+          "珊瑚橙",
+          "草木绿",
+          "奶油白"
+        ],
+        "secondary_palette": [
+          "柔粉色",
+          "纸灰色",
+          "炭黑色",
+          "暖米黄"
+        ],
+        "approximate_palette_hex": {
+          "cobalt_blue": "#1B87E3",
+          "coral_orange": "#F87440",
+          "fresh_green": "#1AAB70",
+          "cream_white": "#FCF0D3",
+          "soft_pink": "#F494CD",
+          "paper_gray": "#C0C1C5",
+          "charcoal": "#1F1D20",
+          "warm_beige": "#F7E5B6"
+        },
+        "color_relationship": "高纯度蓝色背景与橙色主体形成强对比，绿色、奶油白和粉色作为清晰分离的辅助色块。",
+        "adaptation_rule": "可根据新主题增加少量必要的主题色，但必须维持高饱和纯色色块、明确分区和蓝色/暖色的主导关系；HEX仅为视觉近似值，不视为色彩测量标准。",
+        "preserve": true
+      },
+      "03_lighting_system": {
+        "rule": "整体采用均匀、平面化照明，基本不依赖真实投影和体积光。",
+        "depth_logic": "通过色块覆盖、纸片叠放和边缘关系建立轻微层次。",
+        "avoid": "戏剧性明暗、强烈投影、写实环境光和体积光。",
+        "preserve": true
+      },
+      "04_composition_system": {
+        "rule": "竖版或接近参考图比例的极简构图，单一主体或少量紧密关联的主体，周围保留大面积纯色负空间。",
+        "visual_hierarchy": "主体清楚、辅助形状少量出现、背景保持连续且简洁。",
+        "balance": "允许偏心和不对称布局，但视觉重心稳定。",
+        "adaptation_rule": "主体位置可随主题调整，仍保持大留白、清楚视觉中心和简洁层级。",
+        "preserve": true
+      },
+      "05_scale_system": {
+        "rule": "主体以大而简洁的轮廓呈现，内部细节少；主体与背景形成直接尺度对比。",
+        "adaptation_rule": "按新主题调整主体比例，但避免缩小主体并堆积复杂环境细节。",
+        "preserve": true
+      },
+      "06_painting_language": {
+        "rule": "以扁平纸片形状、剪纸轮廓和色块叠接构成图像，避免写实渐变和传统厚涂笔触。",
+        "shape_types": "圆形、椭圆、弧线、长条、不规则花瓣、叶片和简化几何块面。",
+        "preserve": true
+      },
+      "07_edge_hierarchy": {
+        "rule": "轮廓边缘柔和、略带手工剪裁的不规则感，主要通过色彩边界区分形状，不使用明显黑色描边。",
+        "preserve": true
+      },
+      "08_finish_control": {
+        "rule": "主体形状完整、色块边界清楚，纸张纹理可见但不遮蔽轮廓；细节少而有意图。",
+        "preserve": true
+      },
+      "09_information_density": {
+        "rule": "整体信息密度低，主体与辅助符号数量受控，背景大面积留白。",
+        "adaptation_rule": "主题复杂时优先提炼核心视觉隐喻，不通过增加大量小物件表达复杂度。",
+        "preserve": true
+      },
+      "10_material_texture": {
+        "rule": "背景和主要色块均呈哑光彩色纸张质感，具有细密颗粒、轻微纤维和不均匀纸面纹理。",
+        "distribution": "纹理贯穿背景与纸片形状，强度适中且连续。",
+        "avoid": "塑料、玻璃、金属高光、光滑数字渐变和摄影纹理。",
+        "preserve": true
+      },
+      "11_subject_design": {
+        "rule": "人物、动物、植物和物体均以少量有机几何纸片概括；人物默认无五官或只保留极少量符号化特征。",
+        "construction": "以相邻、覆盖和拼接的纯色色块形成可识别轮廓。",
+        "adaptation_rule": "新主题必须重新设计主体形状，不复制原图人物、花朵、头部圆形、手脚颜色或绿色弧线。",
+        "preserve": true
+      },
+      "12_visual_anchor": {
+        "anchors": [
+          "高饱和钴蓝或蓝色纸纹背景",
+          "橙色、绿色、奶油白和粉色的纯色色块",
+          "有机几何剪纸轮廓",
+          "扁平化、弱立体的纸片拼贴结构",
+          "全画面可见的手工纸张颗粒",
+          "单一视觉主体与大面积负空间"
+        ],
+        "preserve": true
+      },
+      "13_visual_tension": {
+        "rule": "通过高纯度色彩对比、大小形状对比、偏心布局和纸片叠接形成轻快视觉张力。",
+        "emotional_effect": "活泼、天真、温暖、简洁和具有手工艺术感。",
+        "preserve": true
+      }
+    },
+    "narrative_identity": {
+      "narrator_identity": "以少量色块和手工纸形状表达主题的极简视觉讲述者。",
+      "emotional_base": [
+        "活泼",
+        "天真",
+        "温暖",
+        "艺术化",
+        "极简",
+        "梦幻"
+      ],
+      "audience_feeling": "轻松、亲切、明快，并能快速识别主体和主题。"
+    }
+  },
+  "reference_content_filter": {
+    "reference_specific_elements": [
+      "原图人物及其具体姿态",
+      "原图橙色花朵",
+      "原图黑色圆形头部",
+      "原图绿色弧形枝条",
+      "原图粉色手部和脚部",
+      "原图灰色上衣与奶油白裤装",
+      "原图人物与花朵之间的具体关系"
+    ],
+    "default_reuse": false,
+    "rule": "上述元素属于参考图的具体内容，不属于STYLE DNA。新主题必须使用新的主体和视觉隐喻。"
+  },
+  "theme_input": {
+    "theme": "{{NEW_THEME}}",
+    "subject": "{{MAIN_SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "visual_metaphor": "{{VISUAL_METAPHOR}}",
+    "visual_focus": "{{VISUAL_FOCUS}}",
+    "output_type": "minimalist_textured_paper_cut_collage",
+    "aspect_ratio": "{{ASPECT_RATIO}}",
+    "orientation": "vertical",
+    "detail_level": "low"
+  },
+  "theme_adaptation_engine": {
+    "universal_theme_support": true,
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "subject_replacement": true,
+    "composition_adaptation": true,
+    "visual_metaphor_replacement": true,
+    "adaptation_rules": [
+      "保持扁平纸片拼贴的造型语言和手工剪裁边缘。",
+      "保持背景与主体色块上的细密纸张颗粒和哑光质感。",
+      "保持高纯度、清晰分离的色块和充足负空间。",
+      "根据新主题重新设计主体、辅助符号和形状关系。",
+      "复杂主题必须先提炼为少量核心有机几何形状。",
+      "不要把新主题自动转为写实、3D、摄影或光滑矢量风格。",
+      "不要复制原图人物、橙色花朵、黑色圆头、绿色弧线或原始姿势。",
+      "保证新主题可识别，同时不牺牲原有极简视觉身份。"
+    ],
+    "theme_adaptation": {
+      "human": "使用无五官或极简符号化人物，以少量平面纸片构成姿态和服饰。",
+      "animal": "将动物轮廓简化为有机几何纸片，保留最重要的识别特征。",
+      "plant": "使用花瓣、叶片、茎和弧形等有机形状构建，不照搬参考图的花朵。",
+      "architecture": "将建筑简化为大块几何轮廓、窗洞和少量色块，不使用复杂透视。",
+      "vehicle": "以车轮、车架、车把等关键结构组成清楚的纸片轮廓，减少机械细节。",
+      "food": "以水果或食物的基本外形和少量叶片、器皿形状表达，保持纯色色块和纸纹。",
+      "product": "提炼产品最具识别度的轮廓，用平面纸片组合而非真实商品渲染。",
+      "abstract": "以有机形状、弧线、圆形和色块形成节奏明确的极简构图。",
+      "other": "分析主题语义，选择最少且最有效的纸片形状表达核心内容。"
+    }
+  },
+  "generation_control": {
+    "preserve_style": true,
+    "allow_theme_change": true,
+    "allow_style_change": false,
+    "preserve_consistency_anchors": true,
+    "model_specific_parameters": {}
+  },
+  "negative_prompt": [
+    "不要复制原图人物、花朵、姿态、黑色圆头或绿色弧线。",
+    "不要转为普通光滑矢量图标。",
+    "避免摄影写实、3D建模和真实透视空间。",
+    "避免光滑渐变、玻璃、塑料和金属高光。",
+    "避免明显粗黑描边。",
+    "避免戏剧性投影和复杂体积光。",
+    "避免复杂背景和过多装饰元素。",
+    "避免纸张纹理只出现在背景而主体色块完全光滑。",
+    "避免纹理过重导致形状边缘和主题识别度下降。",
+    "不要失去高纯度色块、极简主体和大面积负空间。"
+  ],
+  "validation": {
+    "scoring_weights": {
+      "style_fidelity": 30,
+      "color_and_texture": 25,
+      "shape_language": 20,
+      "composition_and_negative_space": 15,
+      "theme_adaptability": 10
+    },
+    "cross_theme_stability": "tested_initial_two_theme",
+    "test_records": [
+      {
+        "theme": "城市自行车",
+        "output_asset": "蓝色背景上的彩纸城市自行车.png",
+        "requested_aspect_ratio": "match_reference",
+        "result": "preliminary_pass",
+        "observed_consistency": "保留蓝色纸纹背景、奶油白轮廓、橙色车架、绿色辅助结构、粉色局部和灰色细节；自行车结构由几何纸片重新构成，未复制原图人物与花朵。"
+      },
+      {
+        "theme": "水果静物",
+        "output_asset": "纸艺果篮与悬垂葡萄.png",
+        "requested_aspect_ratio": "match_reference",
+        "result": "preliminary_pass",
+        "observed_consistency": "保留蓝色颗粒纸背景、平面水果色块、奶油白器皿、有机叶片和纸张肌理；通过水果形状和器皿替换原图主体。"
+      }
+    ],
+    "acceptance_rule": "主题识别清晰，同时保持纸片拼贴、纸张颗粒、扁平色块、鲜明配色和大面积负空间。",
+    "status_note": "已完成两个不同主题的初步生成测试；当前状态为tested，不代表已达到stable。"
+  }
+}

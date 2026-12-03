@@ -23,14 +23,14 @@
 
 ## 跨类型交叉案例｜CASE-0009 HABITATIONAL ECOLOGY
 
-[CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](../../11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md)
+[CASE-0009｜HABITATIONAL ECOLOGY：居住生态信息图](../11-文字可视化-Visualized-Text/CASE-0009-HABITATIONAL-ECOLOGY居住生态信息图/README.md)
 
 该作品由中央概念插画、场地/建筑平面、环形统计图、轴测示意、照片拼贴和密集文本共同构成，主表现类型判断为混合型。用户指定唯一物理档案位于11文字可视化目录；本目录只保留交叉引用，不复制案例文件。
 
 
 ## 跨类型交叉案例｜CASE-0010 ZETDZ
 
-[CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](../../11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)
+[CASE-0010｜ZETDZ：漳州开发区青年人才定居问题信息图](../11-文字可视化-Visualized-Text/CASE-0010-ZETDZ-YOUTH-SETTLEMENT-PROBLEM-DEFINITION/README.md)
 
 该作品同时使用地图、统计图表、人物画像、利益相关者示意、文字和城市摄影，具有混合型辅助表现特征；按用户最终确认，唯一物理归档位于11文字可视化目录，本目录不复制案例文件。
 
