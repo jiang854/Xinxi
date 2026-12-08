@@ -1,0 +1,9 @@
+case_id,item_id,item_name_display,item_name_zh,visual_role,category,evidence_status,verification_note
+CASE-0026,HOW-001-01,Baguette,法棍面包,上层与底层面包,面包,图面可见,不代表份量或配方标准
+CASE-0026,HOW-001-02,Sliced Lettuce,生菜片,夹层蔬菜,蔬菜,图面可见,图面标签转录
+CASE-0026,HOW-001-03,Sliced Paprika,甜椒片,夹层蔬菜,蔬菜,图面可见,图面标签转录
+CASE-0026,HOW-001-04,Sliced Cucumber,黄瓜片,夹层蔬菜,蔬菜,图面可见,图面标签转录
+CASE-0026,HOW-001-05,Salami,萨拉米,夹层肉类,肉类,图面可见,图面标签转录
+CASE-0026,HOW-001-06,Sliced Ham,火腿片,夹层肉类,肉类,图面可见,图面标签转录
+CASE-0026,HOW-001-07,Sliced Cheese,奶酪片,夹层乳制品,乳制品,图面可见,图面标签转录
+CASE-0026,HOW-001-08,Sauce,酱料,面包与夹层之间的酱料,酱料,图面可见,图面标签转录
