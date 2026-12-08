@@ -1,0 +1,4 @@
+case_id,node_id,year_display,event_title_display,description_transcription,engine_or_fuel,visual_evidence,evidence_status,verification_note
+CASE-0025,T002-01,1807,INTERNAL COMBUSTION ENGINE,图面提及Nicéphore与Claude Niépce的早期内燃机实验/应用,内燃机（具体类型待核）,机械结构插画,图面转录/待核实,人名拼写和事件史实需外部史料核验
+CASE-0025,T002-02,1859,TWO STROKE COAL GAS POWERED,图面标题提及双冲程煤气动力发动机并提及Lenoir,煤气动力/双冲程（按图面标题）,机械设备线稿,图面转录/待核实,完整文字和技术史实需外部史料核验
+CASE-0025,T002-03,1870,LIQUID ENERGY FUEL RUN,图面介绍液体燃料应用并提及Hock,液体燃料（按图面标题）,大型飞轮机械插画,图面转录/待核实,姓名拼写、年份和技术描述需外部史料核验
