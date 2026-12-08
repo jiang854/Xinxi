@@ -1,0 +1,29 @@
+event_id,date_text,year,date_precision,event_summary,event_category,people_or_orgs,amount_text,evidence_status,notes
+E001,1800s,1800,century,Charles Edward Fraser was the initial land owner,land,Charles Edward Fraser,,image_transcribed,图面文字转录
+E002,1866,1866,year,John Taylor opened the Railway and County Hotel,hotel,John Taylor,,image_transcribed,开业叙述按图面转录
+E003,1868,1868,year,Bacchus head sculpture placed at hotel entrance,building_art,Mr Goodwillie of Elgin,,image_transcribed,雕塑说明待核实
+E004,22 Jun 1870,1870,exact_date,Springs of Inverness purchased,ownership,,£1,850,image_transcribed,购买对象拼写待核实
+E005,23 May 1871,1871,exact_date,James Squire and George Bain Mackintosh purchases it,ownership,James Squire; George Bain Mackintosh,,image_transcribed,姓名与句意待核实
+E006,10 Dec 1872,1872,exact_date,Hotel purchased by Bailie James Campbell of Royal Hotel Inverness,ownership,James Campbell,,image_transcribed,头衔待核实
+E007,1873,1873,year,James Campbell renamed the hotel Campbells Royal Hotel,hotel,James Campbell,,image_transcribed,图面转录
+E008,1879,1879,year,Forres Cycling Club and royal visit context,local_culture,James Little; Prince Christian; Princess Helena,,uncertain,照片说明及事件关系待核实
+E009,13 Nov 1889,1889,exact_date,Alexander Macdonald acquired and renamed it Royal Station Hotel,ownership,Alexander Macdonald,,image_transcribed,图面转录
+E010,1899,1899,year,Hotel revenue annotation with 2023 value comparison,revenue,,,uncertain,图面可见£2,155及约£354,000换算；口径待核实
+E011,Year 1903,1903,year,Transfer of license from Alexander Macdonald to William Macdonald Pitlochry,license,Alexander Macdonald; William Macdonald,,image_transcribed,拼写待核实
+E012,29 Mar 1905,1905,exact_date,Alexander Macintosh bought the hotel,ownership,Alexander Macintosh,,image_transcribed,姓氏拼写待核实
+E013,31 Mar 1909,1909,exact_date,John Macdonald of Huntly Hotel purchased the Royal,ownership,John Macdonald,,image_transcribed,图面转录
+E014,Year 1921,1921,year,Change in ownership to Martha Crozier Macintyre and Eliza Crozier Macintyre,ownership,Martha Crozier Macintyre; Eliza Crozier Macintyre,,image_transcribed,姓名拼写待核实
+E015,24 Nov 1921,1921,exact_date,Wedding of George Alexander Clyne and Margaret Stronach,social_event,George Alexander Clyne; Margaret Stronach,,image_transcribed,图面转录
+E016,12 Nov 1952,1952,exact_date,John James Macdonald and Elizabeth Mary Macdonald purchased the hotel,ownership,John James Macdonald; Elizabeth Mary Macdonald,£12,000,image_transcribed,图面转录
+E017,1 Nov 1961,1961,exact_date,Hugo Kay Kennedy purchased hotel; Scottish and Newcastle Breweries received bar licenses,ownership_license,Hugo Kay Kennedy; Scottish and Newcastle Breweries,£15,000,image_transcribed,事件与金额对应待核实
+E018,1965,1965,year,Tyler Street trainline passenger operations ceased in October; freight continued until May 1967,railway,,,image_transcribed,图面转录
+E019,11 Jun 1968,1968,exact_date,Caledonian Breweries Limited given licenses for the bar,license,Caledonian Breweries Limited,,image_transcribed,图面转录
+E020,13 Apr 1977,1977,exact_date,James Wright Stewart and Freda Cecilia Macbeth purchased the hotel,ownership,James Wright Stewart; Freda Cecilia Macbeth,£32,000,image_transcribed,括号昵称待核实
+E021,14 Mar 1984,1984,exact_date,Anthony Arthur Oron and Glynis Catherine Orton purchased the hotel,ownership,Anthony Arthur Oron; Glynis Catherine Orton,£110,000,uncertain,人名与金额需核对
+E022,13 Aug 1986,1986,exact_date,Andrew Watt Beattie and Janet McAlpine purchased the hotel,ownership,Andrew Watt Beattie; Janet McAlpine,£117,250,image_transcribed,图面转录
+E023,10 Dec 1986,1986,exact_date,Brian Teasdale purchased the hotel,ownership,Brian Teasdale,£123,000,image_transcribed,图面转录
+E024,1993,1993,year,Royal Hotel taken over by MDP Hotel and Leisure,ownership,MDP Hotel and Leisure,,image_transcribed,图面转录
+E025,1995,1995,year,Stephen Peasnall and Densie Peasnall purchased the Royal,ownership,Stephen Peasnall; Densie Peasnall,,uncertain,姓名拼写待核实
+E026,2016,2016,year,Royal Hotel served as temporary refuge for homeless people,social_use,,,image_transcribed,图面转录
+E027,2019,2019,year,Glasgow School of Art began renting building as student accommodation,building_use,Glasgow School of Art,,image_transcribed,图面转录
+E028,2022,2022,year,Glasgow School of Art acquired the property,building_use,Glasgow School of Art,,image_transcribed,图面转录
