@@ -1,4 +1,7 @@
 # CASE-0023｜WCL-002 艺术主题黑白多方向关键词词云
+
+![CASE-0023 原图：艺术主题黑白多方向关键词词云](./原图-用户上传23.jpg)
+
 - 全库编号：CASE-0023；词云内部编号：WCL-002；跨库编号：17-CASE-0023
 - 主表现类型：17词云信息图；细分类：02中心主词突出型·主题关联型词云
 - 标签：艺术主题、黑白单色、多方向文字、粗体无衬线、非规则聚合、中心词突出
@@ -10,5 +13,5 @@
 ## 核心发现
 ART为最大视觉词汇，周围可辨认CREATIVITY、CRAFT、BALANCE、ABSTRACT、COLOR、PAINT、DESIGN、MODERN、DRAWING、DECOR、BRUSH、TEXTURE、SCULPTURE、GALLERY、BEAUTY、NATURE、LINE、SHAPE、ARTIST、DOT、SCALE。采用白底黑字、粗体无衬线大写、多级字号、横竖及局部倒置混排和不规则聚合。
 
-## 原图
-用户安排后续人工上传。本次只提交研究文档，不上传原图二进制；人工上传后再补README、00概览和分析.md图片嵌入。原图文件记录见原图来源.md。
+## 原图归档
+原图已上传至本案例目录，文件名为`原图-用户上传23.jpg`；README、概览和综合分析均已嵌入该图。原图来源与Git blob信息见[原图来源.md](./原图来源.md)。
