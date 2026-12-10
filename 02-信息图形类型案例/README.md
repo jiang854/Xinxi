@@ -10,6 +10,7 @@
 - [案例录入与知识回写规范](./案例录入与知识回写规范.md)
 - [04-示意图型目录](./04-示意图型-How-to/README.md)
 - [06-比较型目录](./06-比较型-Comparison/README.md)
+- [09-层级表现型目录](./09-层级表现型-Hierarchical/README.md)
 - [11-文字可视化目录](./11-文字可视化-Visualized-Text/README.md)
 - [17-词云信息图目录](./17-词云信息图-Word-Cloud/README.md)
 - [案例分析模板](./案例分析模板.md)
