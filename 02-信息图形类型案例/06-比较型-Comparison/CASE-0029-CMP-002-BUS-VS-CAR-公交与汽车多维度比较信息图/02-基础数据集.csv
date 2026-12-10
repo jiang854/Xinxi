@@ -1,0 +1,6 @@
+case_id,item_id,dimension,dimension_zh,object_left,object_left_symbol,object_right,object_right_symbol,numeric_data,source_level,verification_note
+CASE-0029,CMP-002-001,Affordability,经济性,Bus,thumbs_up,Car,thumbs_down,,L1,仅转录图面符号无成本数据
+CASE-0029,CMP-002-002,Safety,安全性,Bus,thumbs_down,Car,thumbs_up,,L1,仅转录图面符号无安全数据
+CASE-0029,CMP-002-003,Wellbeing,身心健康/福祉,Bus,thumbs_up,Car,thumbs_down,,L1,仅转录图面符号无健康数据
+CASE-0029,CMP-002-004,Impact on the environment,环境影响,Bus,thumbs_up,Car,thumbs_down,,L1,仅转录图面符号无环境数据
+CASE-0029,CMP-002-005,Speed,速度,Bus,thumbs_up,Car,thumbs_down,,L1,仅转录图面符号无速度数据
