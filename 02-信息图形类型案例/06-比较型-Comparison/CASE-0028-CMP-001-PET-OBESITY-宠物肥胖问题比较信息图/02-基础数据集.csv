@@ -1,0 +1,13 @@
+case_id,item_id,metric,subject,value,unit,phase,source_level,verification_note
+CASE-0028,CMP-001-001,overweight_or_obese_share,dogs,52.5,percent,,L1,年份样本和分类定义待核实
+CASE-0028,CMP-001-002,overweight_or_obese_share,cats,58.3,percent,,L1,年份样本和分类定义待核实
+CASE-0028,CMP-001-003,owner_misidentification,pet_owners,45,percent,,L1,调查样本与问题措辞待核实
+CASE-0028,CMP-001-004,illustrated_weight_gain,dogs,5,lbs,,L1,基准体重和情境待核实
+CASE-0028,CMP-001-005,illustrated_weight_gain,cats,2,lbs,,L1,基准体重和情境待核实
+CASE-0028,CMP-001-006,diabetes_risk_multiple,overweight_cats,4,times,,L1,研究来源与比较组待核实
+CASE-0028,CMP-001-007,insurance_claims_amount,VPI_pet_insurance,34000000,USD,last_year,L1,对应年份和统计范围待核实
+CASE-0028,CMP-001-008,premium_pig_ear_equivalent,pig_ear,6,12oz_colas,,L1,原图类比依据待核实
+CASE-0028,CMP-001-009,new_food_ratio,pet,25,percent,days_1_2,L1,原图示例流程非通用兽医处方
+CASE-0028,CMP-001-010,new_food_ratio,pet,50,percent,days_3_4,L1,原图示例流程非通用兽医处方
+CASE-0028,CMP-001-011,new_food_ratio,pet,75,percent,days_5_6,L1,原图示例流程非通用兽医处方
+CASE-0028,CMP-001-012,new_food_ratio,pet,100,percent,day_7,L1,原图示例流程非通用兽医处方
