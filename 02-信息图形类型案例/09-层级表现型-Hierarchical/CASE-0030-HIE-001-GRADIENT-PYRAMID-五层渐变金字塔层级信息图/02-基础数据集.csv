@@ -1,0 +1,6 @@
+tier_no,title_visible,icon_description,color_family,position,right_label,note
+01,Statistics,靶心/目标类线性图标,黄绿色,顶部,Your Title,模板栏目；无统计数值
+02,Payment,银行卡/支付类线性图标,橙黄色,上部,Your Title,模板栏目；无支付金额
+03,Goals,时钟/目标时间类线性图标,橙红色,中部,Your Title,模板栏目；无目标指标
+04,Timeline,圆形统计图样式线性图标,玫红色,下部,Your Title,模板栏目；无时间序列数据
+05,People,人物/用户类线性图标,紫色,底部,Your Title,模板栏目；无人员统计
