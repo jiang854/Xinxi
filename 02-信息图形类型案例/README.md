@@ -16,4 +16,5 @@
 - [17-词云信息图目录](./17-词云信息图-Word-Cloud/README.md)
 - [13-视觉简历目录](./13-视觉简历-Visual-Resume/README.md)
 - [14-手稿型目录](./14-手稿型-Hand-drawn/README.md)
+- [15-编年编目复合型目录](./15-编年编目复合型-Hybrid/README.md)
 - [案例分析模板](./案例分析模板.md)
