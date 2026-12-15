@@ -18,4 +18,5 @@
 - [案例录入与知识回写规范](../案例录入与知识回写规范.md)
 
 ## 已归档案例
+- [CASE-0033｜World Imperia：世界帝国历史人口ISOTYPE人物图标阵列图](./CASE-0033-SIN-002-WORLD-EMPIRES-POPULATION-ISOTYPE-世界帝国历史人口ISOTYPE人物图标阵列图/README.md) — SIN-002；象形统计图／ISOTYPE人物图标阵列；编年型逻辑；原图待用户人工上传。
 - [CASE-0032｜60%电话接收经历人物图标阵列象形统计图](./CASE-0032-SIN-001-PHONE-CALL-60-PERCENT-全球未曾接听电话人口比例人物图标阵列象形统计图/README.md) — SIN-001；象形统计图／人物图标阵列；非真实统计示意模板。

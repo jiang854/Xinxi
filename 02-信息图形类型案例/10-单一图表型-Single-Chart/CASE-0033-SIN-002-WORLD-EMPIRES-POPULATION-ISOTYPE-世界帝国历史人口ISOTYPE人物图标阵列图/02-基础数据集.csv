@@ -1,0 +1,6 @@
+record_id,time_label,entity_label,highlight_color,chart_form,count_status
+R01,A.D.,Imperium Romanum,红色,横向人物图标阵列,未逐个核数
+R02,A.D.,China,黄色,横向人物图标阵列,未逐个核数
+R03,800,Arabian Empire,绿色,横向人物图标阵列,未逐个核数
+R04,1250,Mongolian Empire,深棕色,横向人物图标阵列,未逐个核数
+R05,1938,British Commonwealth of Nations,红色,多行多列人物图标阵列,未逐个核数
