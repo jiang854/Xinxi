@@ -1,0 +1,6 @@
+step_no,step_label,percentage_visible,percentage_numeric,color_family,icon_description,position,note
+1,STEP 01,15% DATA,15,紫蓝色,灯泡/创意提示,底部,图面转录；百分比指标与统计口径未知
+2,STEP 02,27% DATA,27,青蓝色,演示屏/图表人物,下部,图面转录；百分比指标与统计口径未知
+3,STEP 03,55% DATA,55,黄绿色,人物握手/协作,中部,图面转录；百分比指标与统计口径未知
+4,STEP 04,75% DATA,75,黄色,双手/观察类图标,上部,图面转录；百分比指标与统计口径未知
+5,STEP 05,100% DATA,100,橙色,手托金字塔/层级图形,顶部,图面转录；百分比指标与统计口径未知
