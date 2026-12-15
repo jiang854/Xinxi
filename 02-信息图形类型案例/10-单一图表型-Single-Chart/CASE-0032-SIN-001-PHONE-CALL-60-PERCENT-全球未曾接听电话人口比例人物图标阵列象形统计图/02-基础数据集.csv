@@ -1,0 +1,4 @@
+group_id,group_label,icon_count,visual_share,color,meaning_on_image,evidence_status
+G01,高亮人物组,60,60%,深绿色,图面声称从未接到过电话的部分,设计示意值；非真实统计
+G02,非高亮人物组,40,40%,浅绿色,阵列中的剩余部分,由100个视觉单位中剩余40个转录；非真实统计
+TOTAL,全部图标,100,100%,深浅绿,10×10人物图标阵列,仅为图面视觉单位；非现实人口样本
