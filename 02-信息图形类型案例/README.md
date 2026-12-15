@@ -15,4 +15,5 @@
 - [11-文字可视化目录](./11-文字可视化-Visualized-Text/README.md)
 - [17-词云信息图目录](./17-词云信息图-Word-Cloud/README.md)
 - [13-视觉简历目录](./13-视觉简历-Visual-Resume/README.md)
+- [14-手稿型目录](./14-手稿型-Hand-drawn/README.md)
 - [案例分析模板](./案例分析模板.md)

@@ -4,6 +4,8 @@
 
 ## 主归档案例
 
+- [CASE-0036｜DSM校园生态景观效益手稿式信息图](./CASE-0036-DSM-CAMPUS-校园生态景观效益手稿式信息图/README.md) — 编目型；景观手绘与摄影拼贴；生态效益与公共空间体验；用户确认图片授权，原图待人工上传。
+
 - [CASE-0012｜TINY ALLEYWAYS / KAWARA：手绘街巷与屋瓦观察](./CASE-0012-TINY-ALLEYWAYS-KAWARA手绘街巷与屋瓦观察/README.md)
 
 ## 跨类型交叉案例
