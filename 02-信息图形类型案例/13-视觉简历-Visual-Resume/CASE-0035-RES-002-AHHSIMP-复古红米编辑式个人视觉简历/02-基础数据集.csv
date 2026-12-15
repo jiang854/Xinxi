@@ -1,0 +1,47 @@
+record_id,section,field_or_item,visible_value,information_type,evidence_status,notes
+P01,Profile,wordmark,AHHSIMP,identity,visible_text,图面右侧纵向大字标识
+P02,Profile,document_title,履歷書,resume_title,visible_text,顶部竖排中文标题
+P03,Profile,role_1,Graphic Designer,professional_positioning,visible_text,职业定位文字
+P04,Profile,role_2,Photographer,professional_positioning,visible_text,职业定位文字
+P05,Profile,role_3,Artist & Illustrator,professional_positioning,visible_text,职业定位文字
+M01,Personal Markers,decade,99 Last of 90s,personal_marker,visible_text,不据此推断完整出生日期
+M02,Personal Markers,date_label,01 JAN BABE,personal_marker,visible_text,含义未进一步核实
+M03,Personal Markers,flag,Malaysia flag graphic,identity_graphic,visible_graphic,仅记录图形出现
+E01,Education,Hin Hua High School,2012-2017,education,visible_text_not_verified,Klang；SPM Graduate；UEC Graduate；School Prefect
+E02,Education,Fuzhou University,2018-2020,education,visible_text_not_verified,China；Chem Engineering；Full Scholarship；Taekwondo Vice Chair
+E03,Education,Universiti Tunku Abdul Rahman (UTAR),2021-Present,education,visible_text_not_verified,Graphic Design；CGPA 3.4614；Wushu Club
+X01,Experience,Internship,Infopaper Technology Intern (Printing),internship,visible_text_not_verified,未标注起止日期与职责
+X02,Experience,Magazine Layout Design,Magazine Layout Design,design_practice,visible_text_not_verified,项目来源与成果待核实
+X03,Experience,Figma Web Interface Design,Figma Web Interface Design,design_practice,visible_text_not_verified,项目来源与成果待核实
+X04,Experience,Corporate Identity Design,Corporate Identity Design,design_practice,visible_text_not_verified,项目来源与成果待核实
+X05,Experience,Advertising Plan & Packaging Design,Advertising Plan & Packaging Design,design_practice,visible_text_not_verified,项目来源与成果待核实
+X06,Experience,Photography & Studio Photography,Photography & Studio Photography,creative_practice,visible_text_not_verified,项目来源与成果待核实
+X07,Experience,Digital Illustration,Digital Illustration,design_practice,visible_text_not_verified,项目来源与成果待核实
+X08,Experience,Photo Editing & Photomanipulation,Photo Editing & Photomanipulation,creative_practice,visible_text_not_verified,项目来源与成果待核实
+X09,Experience,Video Shooting & Editing,Video Shooting & Editing,creative_practice,visible_text_not_verified,项目来源与成果待核实
+X10,Experience,GIF Creation,GIF Creation,creative_practice,visible_text_not_verified,项目来源与成果待核实
+S01,Skills,Ps,Ps,software_skill,visible_text,仅记录图面缩写
+S02,Skills,Ai,Ai,software_skill,visible_text,仅记录图面缩写
+S03,Skills,Id,Id,software_skill,visible_text,仅记录图面缩写
+S04,Skills,Pr,Pr,software_skill,visible_text,仅记录图面缩写
+S05,Skills,An,An,software_skill,visible_text,仅记录图面缩写
+S06,Skills,unidentified_symbol,graphic_symbol,software_skill_candidate,uncertain_visual,图形标记无法可靠识别不擅自命名
+L01,Languages,Chinese,Chinese,language,visible_text,未标注熟练度
+L02,Languages,Hokkien,Hokkien,language,visible_text,未标注熟练度
+L03,Languages,English,English,language,visible_text,未标注熟练度
+L04,Languages,Cantonese,Cantonese,language,visible_text,未标注熟练度
+L05,Languages,Malay,Malay,language,visible_text,未标注熟练度
+O01,Others,Photography,Photography,other_ability,visible_text,未提供等级或成果
+O02,Others,Creative Thinking,Creative Thinking,other_ability,visible_text,未提供等级或成果
+O03,Others,Drawing & Painting,Drawing & Painting,other_ability,visible_text,未提供等级或成果
+O04,Others,Taekwondo,Taekwondo,other_ability,visible_text,未提供等级或成果
+T01,Personal Traits,Responsible,Responsible,self_description,visible_text,作者自述词语
+T02,Personal Traits,Problem-Solving,Problem-Solving,self_description,visible_text,作者自述词语
+T03,Personal Traits,Ambitious,Ambitious,self_description,visible_text,作者自述词语
+T04,Personal Traits,OCD,OCD,self_description,visible_text,仅按图面转录不作临床解释
+T05,Personal Traits,Responsive,Responsive,self_description,visible_text,作者自述词语
+C01,Contact,Email,visible_field_only,contact,visible_but_not_transcribed,不转录具体邮箱
+C02,Contact,Instagram,visible_field_only,contact,visible_but_not_transcribed,不转录账号
+C03,Contact,Behance,visible_field_only,portfolio_link,visible_but_not_transcribed,不转录具体链接
+C04,Contact,LinkedIn,visible_field_only,professional_network,visible_but_not_transcribed,不转录具体链接
+I01,Portrait,photographic_portrait,portrait_photo,identity_visual,visible_image,右下方人物摄影作为主视觉之一
