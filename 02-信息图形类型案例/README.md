@@ -14,4 +14,5 @@
 - [10-单一图表型目录](./10-单一图表型-Single-Chart/README.md)
 - [11-文字可视化目录](./11-文字可视化-Visualized-Text/README.md)
 - [17-词云信息图目录](./17-词云信息图-Word-Cloud/README.md)
+- [13-视觉简历目录](./13-视觉简历-Visual-Resume/README.md)
 - [案例分析模板](./案例分析模板.md)

@@ -1,0 +1,26 @@
+record_id,section,field_or_item,visible_value,information_type,evidence_status,notes
+P01,Profile,title,NamBees CV,identity,visible_text,作品标题
+P02,Profile,introduction,Self-introduction paragraph,profile_summary,visible_text,不逐字复制自我介绍
+C01,Contact,phone,visible_field_only,contact,visible_but_not_transcribed,避免传播个人联系号码
+C02,Contact,location,visible_field_only,contact,visible_but_not_transcribed,不转录具体地点
+C03,Contact,email,visible_field_only,contact,visible_but_not_transcribed,避免传播个人邮箱
+C04,Contact,portfolio,Behance,portfolio_link,visible_text,二维码内容未解码
+S01,Software,Lr,Lr,software_skill,visible_text,仅记录图面缩写
+S02,Software,Id,Id,software_skill,visible_text,仅记录图面缩写
+S03,Software,Ps,Ps,software_skill,visible_text,仅记录图面缩写
+S04,Software,Ai,Ai,software_skill,visible_text,仅记录图面缩写
+A01,Abilities,Illustration,Illustration,professional_ability,visible_text,
+A02,Abilities,Traditional Drawing,Traditional Drawing,professional_ability,visible_text,
+A03,Abilities,Digital Drawing,Digital Drawing,professional_ability,visible_text,
+A04,Abilities,Graphic Design,Graphic Design,professional_ability,visible_text,
+W01,Work Experience,2022-05 onward,Service Instructor at HD SAISON Finance Company,work_experience,visible_text_not_verified,日期及职位仅为图面转录
+W02,Work Experience,2022-03 onward,Teaching Assistant at GoGo English Center,work_experience,visible_text_not_verified,日期及职位仅为图面转录
+W03,Work Experience,2021-03 to 2022-01,2D Graphic Design for Face It Cosmetics Shop / Call Me Duy Beauty Blogger,work_experience,visible_text_not_verified,日期及职位仅为图面转录
+W04,Work Experience,ongoing_unspecified,Freelance Design at home (all the time),work_experience,visible_text_not_verified,未给出明确起止日期
+L01,Language,English,English,language,visible_text,条形无刻度不换算等级
+L02,Language,Vietnamese,Vietnamese (native),language,visible_text,图面标注native
+I01,Interests,Cats,Cats,interest,visible_text,
+I02,Interests,Tea,Tea,interest,visible_text,
+I03,Interests,Decoration,Decoration,interest,visible_text,
+I04,Interests,Plants,Plants,interest,visible_text,
+I05,Interests,Music,Music,interest,visible_text,
