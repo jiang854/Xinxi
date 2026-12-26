@@ -1,1 +1,18 @@
-record_id,entity,attribute,value,unit,source_reference,evidence_status
+id,label,role,source_reference
+C01,Raw Mat,设备或工序,左上挖掘机旁
+C02,Raw Mill,设备或工序,上部中左
+C03,Preheater,设备或工序,上部中右
+C04,Rotary Kiln,设备或工序,右上设备下沿
+C05,Clinker Storage,设备或工序,中右筒仓旁
+C06,Cement Mill,设备或工序,中左横筒旁
+C07,Mixing,设备或工序,下部车辆旁
+C08,Fabrication,设备或工序,右下设备旁
+C09,Clinker Storage,设备或工序,底部建筑左下
+C10,Description,研究面板,右上角
+C11,Applications,研究面板,右中
+C12,Hypothesis,研究面板,左下
+C13,CCS concrete properties,研究面板,右下图表下沿
+C14,Fabrication Methods Today,研究面板,左下研究面板
+C15,Impact,研究面板,底边中右
+C16,Implementation,研究面板,底边右侧
+C17,CO2,主题标记,顶端中轴

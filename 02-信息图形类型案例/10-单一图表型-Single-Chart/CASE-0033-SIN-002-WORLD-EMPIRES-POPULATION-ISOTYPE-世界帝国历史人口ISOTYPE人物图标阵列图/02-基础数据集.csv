@@ -1,6 +1,6 @@
-record_id,time_label,entity_label,highlight_color,chart_form,count_status
-R01,A.D.,Imperium Romanum,红色,横向人物图标阵列,未逐个核数
-R02,A.D.,China,黄色,横向人物图标阵列,未逐个核数
-R03,800,Arabian Empire,绿色,横向人物图标阵列,未逐个核数
-R04,1250,Mongolian Empire,深棕色,横向人物图标阵列,未逐个核数
-R05,1938,British Commonwealth of Nations,红色,多行多列人物图标阵列,未逐个核数
+id,time_label,entity_label,color,first_col,last_col,layers,unit_value,unit,source_reference
+P1,A.D.,Imperium Romanum,朱红,1,5,1,10,百万人/人形,首层头部 y≈147px
+P2,A.D.,China,黄,16,20,1,10,百万人/人形,首层头部 y≈147px
+P3,800,Arabian Empire,绿,6,10,1,10,百万人/人形,首层头部 y≈257px
+P4,1250,Mongolian Empire,棕,11,15,2,10,百万人/人形,首层头部 y≈367px
+P5,1938,British Commonwealth of Nations,朱红,1,5,10,10,百万人/人形,首层头部 y≈498px

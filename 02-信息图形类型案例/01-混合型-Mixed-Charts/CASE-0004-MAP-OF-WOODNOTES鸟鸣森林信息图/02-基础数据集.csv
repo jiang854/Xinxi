@@ -1,1 +1,17 @@
-record_id,entity,attribute,value,unit,source_reference,evidence_status
+id,group_label,local_no,source_reference
+B11,MIGRATORY BIRDS,1,右栏编号附近 y≈56px
+B12,MIGRATORY BIRDS,2,右栏编号附近 y≈135px
+B13,MIGRATORY BIRDS,3,右栏编号附近 y≈210px
+B14,MIGRATORY BIRDS,4,右栏编号附近 y≈293px
+B21,WINTER BIRDS,1,右栏编号附近 y≈397px
+B22,WINTER BIRDS,2,右栏编号附近 y≈479px
+B23,WINTER BIRDS,3,右栏编号附近 y≈559px
+B24,WINTER BIRDS,4,右栏编号附近 y≈635px
+B31,SUMMER BIRDS,1,右栏编号附近 y≈742px
+B32,SUMMER BIRDS,2,右栏编号附近 y≈821px
+B33,SUMMER BIRDS,3,右栏编号附近 y≈901px
+B34,SUMMER BIRDS,4,右栏编号附近 y≈978px
+B41,RESIDENT BIRDS,1,右栏编号附近 y≈1085px
+B42,RESIDENT BIRDS,2,右栏编号附近 y≈1165px
+B43,RESIDENT BIRDS,3,右栏编号附近 y≈1241px
+B44,RESIDENT BIRDS,4,右栏编号附近 y≈1323px
